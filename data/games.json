@@ -1,10 +1,10 @@
 {
-  "totalGames": 3044,
-  "totalItemsFromAPI": 3092,
+  "totalGames": 3049,
+  "totalItemsFromAPI": 3099,
   "totalPagesProcessed": 62,
   "failedPages": [],
-  "lastUpdated": "2026-12-23T09:57:55.190401",
-  "fetchDate": "2026-12-23 09:57:55",
+  "lastUpdated": "2026-12-24T10:20:45.948955",
+  "fetchDate": "2026-12-24 10:20:45",
   "games": [
     {
       "name": "Fortnite",
@@ -118,7 +118,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.63463.14266622154607482.d96b453b-b3eb-4743-becd-a70353605a2a.a8dfc7b3-4600-4b5b-944c-5e394bbe64e3",
       "url": "https://www.xbox.com/en-US/games/i-am-jesus-christ",
       "releaseDate": "2026-12-11",
-      "rating": 4.5,
+      "rating": 4.6,
       "categories": [
         "Action & adventure",
         "Simulation"
@@ -343,12 +343,113 @@
       "publisherName": "CD PROJEKT RED"
     },
     {
+      "name": "BioShock: Legacy Collection",
+      "title": "BioShock: Legacy Collection",
+      "image": "https://store-images.s-microsoft.com/image/apps.30568.65463610408817762.79858987-3454-4699-81bd-ab83e93fba47.441134f5-242e-4c70-a638-af2460d88b6c",
+      "url": "https://www.xbox.com/en-US/games/bioshock-legacy-collection",
+      "releaseDate": "2016-09-13",
+      "rating": 4.4,
+      "categories": [
+        "Shooter"
+      ],
+      "developer": "Blind Squirrel Games",
+      "publisher": "2K",
+      "price": 49.99,
+      "currency": "USD",
+      "productId": "C2HCDG7L1469",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Experience the visionary worlds of the award-winning BioShock series with BioShock: Legacy Collection. Journey to the cities of Rapture and Columbia in BioShock: Legacy Edition, BioShock 2: Legacy Edition, and BioShock Infinite: Legacy Edition in these unforgettable first-person shooters.",
+      "developerName": "Blind Squirrel Games",
+      "publisherName": "2K"
+    },
+    {
+      "name": "Warhounds",
+      "title": "Warhounds",
+      "image": "https://store-images.s-microsoft.com/image/apps.15911.14566058085588265.54baa4ca-3d46-4631-81f0-36dd454e23a6.add126e7-1f00-42f1-a58d-57ac5e31efd0",
+      "url": "https://www.xbox.com/en-US/games/warhounds",
+      "releaseDate": "2026-12-23",
+      "rating": 1.4,
+      "categories": [
+        "Strategy",
+        "Action & adventure",
+        "Role playing"
+      ],
+      "developer": "The First Studios",
+      "publisher": "Brightika, Inc.",
+      "price": 34.99,
+      "currency": "USD",
+      "productId": "9P293LW5SLS6",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Warhounds is a turn-based tactical game about an elite mercenary squad with an old-school action movie vibe, inspired by XCOM and Jagged Alliance. Recruit unique fighters, upgrade your base, and fight for Africa’s future. Less fake RNG, more true ballistics and lethal tactics.",
+      "developerName": "The First Studios",
+      "publisherName": "Brightika, Inc."
+    },
+    {
+      "name": "Arcade Archives 2 GUZZLER",
+      "title": "Arcade Archives 2 GUZZLER",
+      "image": "https://store-images.s-microsoft.com/image/apps.43684.14061867486563697.175250a4-0493-4175-8757-8044889c4643.b41bf080-dfd1-42ac-b8bc-d32871b5becc",
+      "url": "https://www.xbox.com/en-US/games/arcade-archives-2-guzzler",
+      "releaseDate": "2026-12-23",
+      "rating": 0.0,
+      "categories": [
+        "Action & adventure",
+        "Classics"
+      ],
+      "developer": "HAMSTER Corporation",
+      "publisher": "HAMSTER Corporation",
+      "price": 9.99,
+      "currency": "USD",
+      "productId": "9N7MQRDW0V6B",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "\"GUZZLER\" is an action game released by TEHKAN (KOEI TECMO GAMES) in 1983. \nControl Guzzler the merry firefighter and put out raging fires. \nSince the fires constantly spawn enemies, quick decisions and action are the key to victory!",
+      "developerName": "HAMSTER Corporation",
+      "publisherName": "HAMSTER Corporation"
+    },
+    {
+      "name": "Infernal Reaper",
+      "title": "Infernal Reaper",
+      "image": "https://store-images.s-microsoft.com/image/apps.43331.13524736393767215.aac072d6-fc22-4d1b-bf76-53c09ff7caac.8c784e39-8b5b-4a7d-8a44-8f820142dda8",
+      "url": "https://www.xbox.com/en-US/games/infernal-reaper",
+      "releaseDate": "2026-12-23",
+      "rating": 0.0,
+      "categories": [
+        "Action & adventure",
+        "Platformer"
+      ],
+      "developer": "Maria",
+      "publisher": "Phoenix Reborn Games",
+      "price": 4.99,
+      "currency": "USD",
+      "productId": "9N9WSGGQ9JQX",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Wield your scythe, harvest Sins across Hell, and strike forbidden bargains in this action platformer.",
+      "developerName": "Maria",
+      "publisherName": "Phoenix Reborn Games"
+    },
+    {
       "name": "Gold Mining Simulator - Definitive Edition",
       "title": "Gold Mining Simulator - Definitive Edition",
       "image": "https://store-images.s-microsoft.com/image/apps.43967.13698121563030034.9cb2048a-2ff9-4e76-9c09-68b17a3762ab.f1dfe7c3-da98-45e0-bbd7-61b61c1dcfb2",
       "url": "https://www.xbox.com/en-US/games/gold-mining-simulator-definitive-edition",
       "releaseDate": "2026-12-22",
-      "rating": 3.2,
+      "rating": 4.0,
       "categories": [
         "Family & kids",
         "Simulation"
@@ -395,30 +496,6 @@
       "description": "",
       "developerName": "Eastasiasoft Limited, ZOO Corporation",
       "publisherName": "Eastasiasoft Limited"
-    },
-    {
-      "name": "BioShock: Legacy Collection",
-      "title": "BioShock: Legacy Collection",
-      "image": "https://store-images.s-microsoft.com/image/apps.30568.65463610408817762.79858987-3454-4699-81bd-ab83e93fba47.441134f5-242e-4c70-a638-af2460d88b6c",
-      "url": "https://www.xbox.com/en-US/games/bioshock-legacy-collection",
-      "releaseDate": "2016-09-13",
-      "rating": 4.4,
-      "categories": [
-        "Shooter"
-      ],
-      "developer": "Blind Squirrel Games",
-      "publisher": "2K",
-      "price": 49.99,
-      "currency": "USD",
-      "productId": "C2HCDG7L1469",
-      "availableOn": [
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Experience the visionary worlds of the award-winning BioShock series with BioShock: Legacy Collection. Journey to the cities of Rapture and Columbia in BioShock: Legacy Edition, BioShock 2: Legacy Edition, and BioShock Infinite: Legacy Edition in these unforgettable first-person shooters.",
-      "developerName": "Blind Squirrel Games",
-      "publisherName": "2K"
     },
     {
       "name": "Escape the Backrooms",
@@ -472,57 +549,6 @@
       "publisherName": "REDOCTANE GAMES LLC. "
     },
     {
-      "name": "Quasimorph",
-      "title": "Quasimorph",
-      "image": "https://store-images.s-microsoft.com/image/apps.49273.14606749719817911.f8f28902-0164-4a1b-ad9f-fbacf17830af.d41e3fad-7d01-4076-bd30-f72f494a647d",
-      "url": "https://www.xbox.com/en-US/games/quasimorph",
-      "releaseDate": "2026-12-17",
-      "rating": 5.0,
-      "categories": [
-        "Role playing",
-        "Simulation",
-        "Strategy"
-      ],
-      "developer": "Magnum Scriptum",
-      "publisher": "HypeTrain Digital",
-      "price": 24.99,
-      "currency": "USD",
-      "productId": "9P74W2R6X7FG",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Take on a role of a hardened PMC fighter in a dark turn-based extraction RPG. Engage in unforgiving combat, manage your ship and pile up the bodies of your clones to unravel the dark mystery behind threat to all life.",
-      "developerName": "Magnum Scriptum",
-      "publisherName": "HypeTrain Digital"
-    },
-    {
-      "name": "Village Merchant",
-      "title": "Village Merchant",
-      "image": "https://store-images.s-microsoft.com/image/apps.31519.14554582855062431.d060fd61-cead-4668-8f79-b94a87b37ae7.f4a3e867-ef6e-46c6-9b0d-ea48ce9c9c19",
-      "url": "https://www.xbox.com/en-US/games/village-merchant",
-      "releaseDate": "2026-12-18",
-      "rating": 4.2,
-      "categories": [
-        "Simulation",
-        "Family & kids"
-      ],
-      "developer": "PlayWay",
-      "publisher": "PlayWay S.A.",
-      "price": 9.99,
-      "currency": "USD",
-      "productId": "9P2MW6WZKBZ2",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "",
-      "developerName": "PlayWay",
-      "publisherName": "PlayWay S.A."
-    },
-    {
       "name": "STAR WARS: Knights of the Old Republic Remake™",
       "title": "STAR WARS: Knights of the Old Republic Remake™",
       "image": "https://store-images.s-microsoft.com/image/apps.37451.13525168118506312.4bb05aed-ab5f-4f7c-bb58-e90ae079202d.a0de5c93-a012-4453-9b2b-9907223e3321",
@@ -546,32 +572,6 @@
       "description": "Rediscover STAR WARS: Knights of the Old Republic Remake™, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk.",
       "developerName": "Saber Interactive Inc.",
       "publisherName": "Saber Interactive Inc."
-    },
-    {
-      "name": "Outbreak Vengeance",
-      "title": "Outbreak Vengeance",
-      "image": "https://store-images.s-microsoft.com/image/apps.5650.13839690905070839.ec0748b1-cd1a-479c-8578-e6f3984758b7.3c977a47-81de-463a-8285-42c07193d884",
-      "url": "https://www.xbox.com/en-US/games/outbreak-vengeance",
-      "releaseDate": "2026-12-18",
-      "rating": 4.0,
-      "categories": [
-        "Shooter",
-        "Action & adventure",
-        "Role playing"
-      ],
-      "developer": "Dead Drop Studios LLC",
-      "publisher": "Dead Drop Studios LLC",
-      "price": 19.99,
-      "currency": "USD",
-      "productId": "9MWPK8X8HWVJ",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Take down the zombie menace and get your VENGEANCE in this action-packed fixed camera beat-em-up and overhead shooter hybrid. In Outbreak Vengeance, beat your foes with melee attacks and pick up weapons in 3rd person stages. In Magnum Opus, enjoy classic twin-stick arcade action and let the bullets fly!",
-      "developerName": "Dead Drop Studios LLC",
-      "publisherName": "Dead Drop Studios LLC"
     },
     {
       "name": "Cyberpunk 2077: Ultimate Edition",
@@ -599,54 +599,30 @@
       "publisherName": "CD PROJEKT RED"
     },
     {
-      "name": "Fell & Sell",
-      "title": "Fell & Sell",
-      "image": "https://store-images.s-microsoft.com/image/apps.48610.14160035562271586.79ac2201-c20c-4a92-a062-72ba735afb28.05ced809-3bcb-4a58-98b9-c2e6a7f8bd6f",
-      "url": "https://www.xbox.com/en-US/games/fell-&-sell",
+      "name": "Quasimorph",
+      "title": "Quasimorph",
+      "image": "https://store-images.s-microsoft.com/image/apps.49273.14606749719817911.f8f28902-0164-4a1b-ad9f-fbacf17830af.d41e3fad-7d01-4076-bd30-f72f494a647d",
+      "url": "https://www.xbox.com/en-US/games/quasimorph",
       "releaseDate": "2026-12-17",
-      "rating": 4.2,
+      "rating": 5.0,
       "categories": [
         "Role playing",
-        "Simulation"
-      ],
-      "developer": "Art Games Studio S.A.",
-      "publisher": "Art Games Studio S.A., PlayWay S.A,",
-      "price": 14.99,
-      "currency": "USD",
-      "productId": "9PD6PSWNF0F7",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Slay. Loot. Sell. Survive! \nDive into a first-person blend of hack-and-slash roguelike and shop management. Plunder deadly dungeons for loot, escape alive, craft, and stock your shelves. \nThen risk it all once more for profit!",
-      "developerName": "Art Games Studio S.A.",
-      "publisherName": "Art Games Studio S.A., PlayWay S.A,"
-    },
-    {
-      "name": "PBA Pro Bowling 2027",
-      "title": "PBA Pro Bowling 2027",
-      "image": "https://store-images.s-microsoft.com/image/apps.17090.14373451588335278.ff622461-67bf-4365-aa36-317f01937be4.4cd3c227-6e04-4533-852f-7f8810d7f9e8",
-      "url": "https://www.xbox.com/en-US/games/pba-pro-bowling-2027",
-      "releaseDate": "2026-12-17",
-      "rating": 4.4,
-      "categories": [
         "Simulation",
-        "Sports"
+        "Strategy"
       ],
-      "developer": "FarSight Studios",
-      "publisher": "FarSight Studios",
-      "price": 39.99,
+      "developer": "Magnum Scriptum",
+      "publisher": "HypeTrain Digital",
+      "price": 24.99,
       "currency": "USD",
-      "productId": "9NRZPFDW49MW",
+      "productId": "9P74W2R6X7FG",
       "availableOn": [
         "Handheld",
         "PC",
         "XboxSeriesX"
       ],
-      "description": "Dominate the lanes in PBA Pro Bowling 2027! Customize your bowler’s unique style and arsenal with in-depth ball mechanics and Perks. Forge your legacy in PBA Tour Mode and Online Leagues, and defend your title in Online Tournaments and Ranked Play. This is where champions are made.",
-      "developerName": "FarSight Studios",
-      "publisherName": "FarSight Studios"
+      "description": "Take on a role of a hardened PMC fighter in a dark turn-based extraction RPG. Engage in unforgiving combat, manage your ship and pile up the bodies of your clones to unravel the dark mystery behind threat to all life.",
+      "developerName": "Magnum Scriptum",
+      "publisherName": "HypeTrain Digital"
     },
     {
       "name": "Mortal Kombat™ 1",
@@ -672,6 +648,31 @@
       "description": "Discover a reborn Mortal Kombat™ Universe created by the Fire God Liu Kang. Mortal Kombat™ 1 ushers in a new era of the iconic franchise with a new fighting system, game modes, and fatalities!",
       "developerName": "NetherRealm Studios ",
       "publisherName": "Warner Bros. Games"
+    },
+    {
+      "name": "Village Merchant",
+      "title": "Village Merchant",
+      "image": "https://store-images.s-microsoft.com/image/apps.31519.14554582855062431.d060fd61-cead-4668-8f79-b94a87b37ae7.f4a3e867-ef6e-46c6-9b0d-ea48ce9c9c19",
+      "url": "https://www.xbox.com/en-US/games/village-merchant",
+      "releaseDate": "2026-12-18",
+      "rating": 4.2,
+      "categories": [
+        "Simulation",
+        "Family & kids"
+      ],
+      "developer": "PlayWay",
+      "publisher": "PlayWay S.A.",
+      "price": 9.99,
+      "currency": "USD",
+      "productId": "9P2MW6WZKBZ2",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "",
+      "developerName": "PlayWay",
+      "publisherName": "PlayWay S.A."
     },
     {
       "name": "ARC Raiders",
@@ -752,6 +753,32 @@
       "publisherName": "2K"
     },
     {
+      "name": "Outbreak Vengeance",
+      "title": "Outbreak Vengeance",
+      "image": "https://store-images.s-microsoft.com/image/apps.5650.13839690905070839.ec0748b1-cd1a-479c-8578-e6f3984758b7.3c977a47-81de-463a-8285-42c07193d884",
+      "url": "https://www.xbox.com/en-US/games/outbreak-vengeance",
+      "releaseDate": "2026-12-18",
+      "rating": 4.0,
+      "categories": [
+        "Shooter",
+        "Action & adventure",
+        "Role playing"
+      ],
+      "developer": "Dead Drop Studios LLC",
+      "publisher": "Dead Drop Studios LLC",
+      "price": 19.99,
+      "currency": "USD",
+      "productId": "9MWPK8X8HWVJ",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Take down the zombie menace and get your VENGEANCE in this action-packed fixed camera beat-em-up and overhead shooter hybrid. In Outbreak Vengeance, beat your foes with melee attacks and pick up weapons in 3rd person stages. In Magnum Opus, enjoy classic twin-stick arcade action and let the bullets fly!",
+      "developerName": "Dead Drop Studios LLC",
+      "publisherName": "Dead Drop Studios LLC"
+    },
+    {
       "name": "Spyro: A Realm Beyond™ - Standard Edition",
       "title": "Spyro: A Realm Beyond™ - Standard Edition",
       "image": "https://store-images.s-microsoft.com/image/apps.55443.14595188504354641.e024fa1f-5924-4efc-9c1a-fbd007553628.132f108b-bf44-41b5-abfb-5304eebafa20",
@@ -773,6 +800,56 @@
       "description": "Soar to new heights as Spyro™ the Dragon and explore Emestria, an enchanting realm filled with ancient mysteries to solve, magical gems to collect, charming characters to befriend and an all-new epic adventure to experience.",
       "developerName": "",
       "publisherName": "Activision Publishing Inc."
+    },
+    {
+      "name": "Fell & Sell",
+      "title": "Fell & Sell",
+      "image": "https://store-images.s-microsoft.com/image/apps.48610.14160035562271586.79ac2201-c20c-4a92-a062-72ba735afb28.05ced809-3bcb-4a58-98b9-c2e6a7f8bd6f",
+      "url": "https://www.xbox.com/en-US/games/fell-&-sell",
+      "releaseDate": "2026-12-17",
+      "rating": 4.3,
+      "categories": [
+        "Role playing",
+        "Simulation"
+      ],
+      "developer": "Art Games Studio S.A.",
+      "publisher": "Art Games Studio S.A., PlayWay S.A,",
+      "price": 14.99,
+      "currency": "USD",
+      "productId": "9PD6PSWNF0F7",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Slay. Loot. Sell. Survive! \nDive into a first-person blend of hack-and-slash roguelike and shop management. Plunder deadly dungeons for loot, escape alive, craft, and stock your shelves. \nThen risk it all once more for profit!",
+      "developerName": "Art Games Studio S.A.",
+      "publisherName": "Art Games Studio S.A., PlayWay S.A,"
+    },
+    {
+      "name": "PBA Pro Bowling 2027",
+      "title": "PBA Pro Bowling 2027",
+      "image": "https://store-images.s-microsoft.com/image/apps.17090.14373451588335278.ff622461-67bf-4365-aa36-317f01937be4.4cd3c227-6e04-4533-852f-7f8810d7f9e8",
+      "url": "https://www.xbox.com/en-US/games/pba-pro-bowling-2027",
+      "releaseDate": "2026-12-17",
+      "rating": 4.5,
+      "categories": [
+        "Simulation",
+        "Sports"
+      ],
+      "developer": "FarSight Studios",
+      "publisher": "FarSight Studios",
+      "price": 39.99,
+      "currency": "USD",
+      "productId": "9NRZPFDW49MW",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Dominate the lanes in PBA Pro Bowling 2027! Customize your bowler’s unique style and arsenal with in-depth ball mechanics and Perks. Forge your legacy in PBA Tour Mode and Online Leagues, and defend your title in Online Tournaments and Ranked Play. This is where champions are made.",
+      "developerName": "FarSight Studios",
+      "publisherName": "FarSight Studios"
     },
     {
       "name": "Once Human",
@@ -829,112 +906,6 @@
       "publisherName": "SQUARE ENIX"
     },
     {
-      "name": "Planet Harvester: Incremental Odyssey",
-      "title": "Planet Harvester: Incremental Odyssey",
-      "image": "https://store-images.s-microsoft.com/image/apps.46193.14393989110055373.a11682cb-e0bc-4e5d-8577-0c1a1cf83dfc.d17908f6-d066-4be8-810b-3ee83ec1f991",
-      "url": "https://www.xbox.com/en-US/games/planet-harvester-incremental-odyssey",
-      "releaseDate": "2026-12-18",
-      "rating": 4.1,
-      "categories": [
-        "Simulation",
-        "Strategy",
-        "Family & kids",
-        "Racing & flying"
-      ],
-      "developer": "Galysh Company",
-      "publisher": "Brinemedia",
-      "price": 5.99,
-      "currency": "USD",
-      "productId": "9NVQC22GCRK8",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Harvest resources, upgrade vehicle, and explore unique worlds!",
-      "developerName": "Galysh Company",
-      "publisherName": "Brinemedia"
-    },
-    {
-      "name": "Polly The Warrior",
-      "title": "Polly The Warrior",
-      "image": "https://store-images.s-microsoft.com/image/apps.8166.13625527767234248.185d416d-3de6-4321-b041-6fc6606c7051.3d156514-25f9-4695-ba3a-9b2da9c67c09",
-      "url": "https://www.xbox.com/en-US/games/polly-the-warrior",
-      "releaseDate": "2026-12-18",
-      "rating": 4.8,
-      "categories": [
-        "Platformer",
-        "Action & adventure"
-      ],
-      "developer": "RAFAEL V.F",
-      "publisher": "My Night Sun Games",
-      "price": 7.99,
-      "currency": "USD",
-      "productId": "9NHHGH963CFP",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Join Polly in a 2D adventure of swordplay, platforming, courage, family and hope.",
-      "developerName": "RAFAEL V.F",
-      "publisherName": "My Night Sun Games"
-    },
-    {
-      "name": "Animal Shelter 2",
-      "title": "Animal Shelter 2",
-      "image": "https://store-images.s-microsoft.com/image/apps.64263.14316366865697143.abc8d4f5-ba63-4eb0-bb74-3a0f5af7538d.9fbc7005-8036-4ee9-955c-a1954350662d",
-      "url": "https://www.xbox.com/en-US/games/animal-shelter-2",
-      "releaseDate": "2026-12-17",
-      "rating": 0.0,
-      "categories": [
-        "Simulation",
-        "Family & kids",
-        "Other"
-      ],
-      "developer": "Games Incubator S.A., ConsoleWay S.A.",
-      "publisher": "Games Incubator S.A",
-      "price": 24.99,
-      "currency": "USD",
-      "productId": "9PLBQVR9XBQ4",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxSeriesX"
-      ],
-      "description": "Care for animals and find them loving forever homes",
-      "developerName": "Games Incubator S.A., ConsoleWay S.A.",
-      "publisherName": "Games Incubator S.A"
-    },
-    {
-      "name": "Pharmacy Store Simulator",
-      "title": "Pharmacy Store Simulator",
-      "image": "https://store-images.s-microsoft.com/image/apps.47617.13583200287419033.007f7e93-01f0-4ebe-a768-005d998fd3e9.07acc562-ade0-4923-8581-722879cc7694",
-      "url": "https://www.xbox.com/en-US/games/pharmacy-store-simulator",
-      "releaseDate": "2026-12-15",
-      "rating": 4.1,
-      "categories": [
-        "Simulation",
-        "Educational"
-      ],
-      "developer": "Art Games Studio S.A.",
-      "publisher": "PlayWay S.A.",
-      "price": 9.99,
-      "currency": "USD",
-      "productId": "9NG2Q8F0D738",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Run your own Pharmacy! Sell medicines, advise customers, validate prescriptions, and fulfill them. Start small and expand your business - make it big in the medicine world!",
-      "developerName": "Art Games Studio S.A.",
-      "publisherName": "PlayWay S.A."
-    },
-    {
       "name": "FINAL FANTASY VII REMAKE INTERGRADE",
       "title": "FINAL FANTASY VII REMAKE INTERGRADE",
       "image": "https://store-images.s-microsoft.com/image/apps.28826.14378305291947412.8d8cbc22-0457-455b-807c-34822c76e54f.9fcd146c-7470-4126-9018-d050dd7c6726",
@@ -988,6 +959,34 @@
       "publisherName": "Serenity Forge"
     },
     {
+      "name": "Planet Harvester: Incremental Odyssey",
+      "title": "Planet Harvester: Incremental Odyssey",
+      "image": "https://store-images.s-microsoft.com/image/apps.46193.14393989110055373.a11682cb-e0bc-4e5d-8577-0c1a1cf83dfc.d17908f6-d066-4be8-810b-3ee83ec1f991",
+      "url": "https://www.xbox.com/en-US/games/planet-harvester-incremental-odyssey",
+      "releaseDate": "2026-12-18",
+      "rating": 4.1,
+      "categories": [
+        "Simulation",
+        "Strategy",
+        "Family & kids",
+        "Racing & flying"
+      ],
+      "developer": "Galysh Company",
+      "publisher": "Brinemedia",
+      "price": 5.99,
+      "currency": "USD",
+      "productId": "9NVQC22GCRK8",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Harvest resources, upgrade vehicle, and explore unique worlds!",
+      "developerName": "Galysh Company",
+      "publisherName": "Brinemedia"
+    },
+    {
       "name": "Wand & Order: Tidy up the Magic shop!",
       "title": "Wand & Order: Tidy up the Magic shop!",
       "image": "https://store-images.s-microsoft.com/image/apps.43915.14027881473664341.4a168d76-7e5c-4260-bebd-23ea760a4953.3e805310-c82c-4ecc-93c2-cc6ea9f237e7",
@@ -1015,6 +1014,84 @@
       "publisherName": "OnSkull Games"
     },
     {
+      "name": "Animal Shelter 2",
+      "title": "Animal Shelter 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.64263.14316366865697143.abc8d4f5-ba63-4eb0-bb74-3a0f5af7538d.9fbc7005-8036-4ee9-955c-a1954350662d",
+      "url": "https://www.xbox.com/en-US/games/animal-shelter-2",
+      "releaseDate": "2026-12-17",
+      "rating": 0.0,
+      "categories": [
+        "Simulation",
+        "Family & kids",
+        "Other"
+      ],
+      "developer": "Games Incubator S.A., ConsoleWay S.A.",
+      "publisher": "Games Incubator S.A",
+      "price": 24.99,
+      "currency": "USD",
+      "productId": "9PLBQVR9XBQ4",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxSeriesX"
+      ],
+      "description": "Care for animals and find them loving forever homes",
+      "developerName": "Games Incubator S.A., ConsoleWay S.A.",
+      "publisherName": "Games Incubator S.A"
+    },
+    {
+      "name": "Pharmacy Store Simulator",
+      "title": "Pharmacy Store Simulator",
+      "image": "https://store-images.s-microsoft.com/image/apps.47617.13583200287419033.007f7e93-01f0-4ebe-a768-005d998fd3e9.07acc562-ade0-4923-8581-722879cc7694",
+      "url": "https://www.xbox.com/en-US/games/pharmacy-store-simulator",
+      "releaseDate": "2026-12-15",
+      "rating": 3.9,
+      "categories": [
+        "Simulation",
+        "Educational"
+      ],
+      "developer": "Art Games Studio S.A.",
+      "publisher": "PlayWay S.A.",
+      "price": 9.99,
+      "currency": "USD",
+      "productId": "9NG2Q8F0D738",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Run your own Pharmacy! Sell medicines, advise customers, validate prescriptions, and fulfill them. Start small and expand your business - make it big in the medicine world!",
+      "developerName": "Art Games Studio S.A.",
+      "publisherName": "PlayWay S.A."
+    },
+    {
+      "name": "Polly The Warrior",
+      "title": "Polly The Warrior",
+      "image": "https://store-images.s-microsoft.com/image/apps.8166.13625527767234248.185d416d-3de6-4321-b041-6fc6606c7051.3d156514-25f9-4695-ba3a-9b2da9c67c09",
+      "url": "https://www.xbox.com/en-US/games/polly-the-warrior",
+      "releaseDate": "2026-12-18",
+      "rating": 4.8,
+      "categories": [
+        "Platformer",
+        "Action & adventure"
+      ],
+      "developer": "RAFAEL V.F",
+      "publisher": "My Night Sun Games",
+      "price": 7.99,
+      "currency": "USD",
+      "productId": "9NHHGH963CFP",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Join Polly in a 2D adventure of swordplay, platforming, courage, family and hope.",
+      "developerName": "RAFAEL V.F",
+      "publisherName": "My Night Sun Games"
+    },
+    {
       "name": "Rock, Paper, Rumble",
       "title": "Rock, Paper, Rumble",
       "image": "https://store-images.s-microsoft.com/image/apps.43281.14231705618199638.c42d90a7-7035-4031-b666-a95be65e8ef7.8213f74d-7fb3-499d-9968-9a7ee4bbd7a0",
@@ -1040,6 +1117,83 @@
       "description": "Read your rival. Build your deck. Win the rumble. Choose from six fighters in card-powered rock, paper, scissors battles, conquer the campaign, test yourself in Survival, or challenge a friend in local two-player Versus.",
       "developerName": "Super Villain Games",
       "publisherName": "Super Villain Games"
+    },
+    {
+      "name": "Where Winds Meet",
+      "title": "Where Winds Meet",
+      "image": "https://store-images.s-microsoft.com/image/apps.42564.14070230506579552.c6e9f089-9089-4b9a-bfba-8fbc01f63cb1.bd02e817-7536-48f6-89ed-45b293af11e1",
+      "url": "https://www.xbox.com/en-US/games/where-winds-meet",
+      "releaseDate": "2026-06-07",
+      "rating": 3.2,
+      "categories": [
+        "Role playing",
+        "Action & adventure",
+        "Fighting"
+      ],
+      "developer": "Everstone Studio",
+      "publisher": "NetEase Games",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9N76QGDS5GJR",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxSeriesX"
+      ],
+      "description": "Where Winds Meet is an epic Wuxia open-world action-adventure RPG set in ancient China at the tenth century. Players will assume the role of a young sword master as they embark on a journey to uncover the mysteries of their own identity. Let the wind carry your legend on an epic journey to the East!Game requires online multiplayer and user-generated content to play on both console and PC.",
+      "developerName": "Everstone Studio",
+      "publisherName": "NetEase Games"
+    },
+    {
+      "name": "007 First Light - Free Starter Pack",
+      "title": "007 First Light - Free Starter Pack",
+      "image": "https://store-images.s-microsoft.com/image/apps.127.14250665590583623.131f1441-95cb-4c2b-ab16-94fc87cfdb7a.3dfa3eee-8d77-490c-8008-62613bf7bcc2",
+      "url": "https://www.xbox.com/en-US/games/007-first-light-free-starter-pack",
+      "releaseDate": "2026-11-04",
+      "rating": 4.3,
+      "categories": [
+        "Action & adventure"
+      ],
+      "developer": "IO Interactive A/S",
+      "publisher": "IO Interactive A/S",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9PL3KW681MSD",
+      "availableOn": [
+        "PC",
+        "XCloud",
+        "XboxSeriesX"
+      ],
+      "description": "Get the 007 First Light Free Starter Pack, and step into the world of espionage for FREE.\n\nExperience the opening chapter in Iceland, and discover the beginnings of this re-imagined origin story of James Bond.",
+      "developerName": "IO Interactive A/S",
+      "publisherName": "IO Interactive A/S"
+    },
+    {
+      "name": "Golf Orbit: Perfect Swing",
+      "title": "Golf Orbit: Perfect Swing",
+      "image": "https://store-images.s-microsoft.com/image/apps.6954.13532652923381086.e0074f27-f020-4aad-854a-5eacf8b90e10.4caa4d16-d243-481e-b1a0-6090e6948e9f",
+      "url": "https://www.xbox.com/en-US/games/golf-orbit-perfect-swing",
+      "releaseDate": "2026-12-11",
+      "rating": 3.0,
+      "categories": [
+        "Sports",
+        "Other"
+      ],
+      "developer": "TapNation",
+      "publisher": "QubicGames",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9N9Q8VFJL1NF",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "The sky isn't the limit. It's just the beginning!",
+      "developerName": "TapNation",
+      "publisherName": "QubicGames"
     },
     {
       "name": "Haul Yeah!",
@@ -1120,6 +1274,59 @@
       "publisherName": "KANUNİ GAMES OYUN YAZILIM VE PAZARLAMA TİCARET LİMİTED ŞİRKETİ"
     },
     {
+      "name": "Dancin' Divas",
+      "title": "Dancin' Divas",
+      "image": "https://store-images.s-microsoft.com/image/apps.11281.14221952092480157.ac86554f-a471-4206-aacb-6a316a0fe47d.4b35f4d4-d86c-4960-885e-1cf5eacf9da3",
+      "url": "https://www.xbox.com/en-US/games/dancin-divas",
+      "releaseDate": "2026-12-16",
+      "rating": 4.8,
+      "categories": [
+        "Fighting",
+        "Action & adventure"
+      ],
+      "developer": "Eastasiasoft Limited, Shady Corner Games",
+      "publisher": "Eastasiasoft Limited",
+      "price": 14.99,
+      "currency": "USD",
+      "productId": "9PJ6F8BQS0VG",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "",
+      "developerName": "Eastasiasoft Limited, Shady Corner Games",
+      "publisherName": "Eastasiasoft Limited"
+    },
+    {
+      "name": "Palworld",
+      "title": "Palworld",
+      "image": "https://store-images.s-microsoft.com/image/apps.30111.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.5fdce5d0-1a1e-4091-afbf-3756842ccb72",
+      "url": "https://www.xbox.com/en-US/games/palworld",
+      "releaseDate": "2024-01-19",
+      "rating": 4.2,
+      "categories": [
+        "Action & adventure",
+        "Role playing"
+      ],
+      "developer": "Pocketpair",
+      "publisher": "Pocketpair",
+      "price": 29.99,
+      "currency": "USD",
+      "productId": "9NKV34XDW014",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "You can peacefully live alongside mysterious creatures known as Pals or risk your life to drive off a ruthless poaching syndicate.",
+      "developerName": "Pocketpair",
+      "publisherName": "Pocketpair"
+    },
+    {
       "name": "Arcade Archives 2 RIDGE RACER 2",
       "title": "Arcade Archives 2 RIDGE RACER 2",
       "image": "https://store-images.s-microsoft.com/image/apps.34682.13922834339730949.a197ef7c-2169-46e7-b69b-09e6f03798ab.c608e25f-1205-441b-a8be-15d0ecd13c83",
@@ -1169,32 +1376,6 @@
       "publisherName": "IzanagiGames, Inc."
     },
     {
-      "name": "Dancin' Divas",
-      "title": "Dancin' Divas",
-      "image": "https://store-images.s-microsoft.com/image/apps.11281.14221952092480157.ac86554f-a471-4206-aacb-6a316a0fe47d.4b35f4d4-d86c-4960-885e-1cf5eacf9da3",
-      "url": "https://www.xbox.com/en-US/games/dancin-divas",
-      "releaseDate": "2026-12-16",
-      "rating": 4.8,
-      "categories": [
-        "Fighting",
-        "Action & adventure"
-      ],
-      "developer": "Eastasiasoft Limited, Shady Corner Games",
-      "publisher": "Eastasiasoft Limited",
-      "price": 14.99,
-      "currency": "USD",
-      "productId": "9PJ6F8BQS0VG",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "",
-      "developerName": "Eastasiasoft Limited, Shady Corner Games",
-      "publisherName": "Eastasiasoft Limited"
-    },
-    {
       "name": "Arcade Archives 2 RADICAL RADIAL",
       "title": "Arcade Archives 2 RADICAL RADIAL",
       "image": "https://store-images.s-microsoft.com/image/apps.38172.14349235947586234.d920e867-844d-4301-bb5d-55dc59a8f53d.f166c7ba-3e7a-4ebb-abb4-ddd8917da1a5",
@@ -1220,57 +1401,28 @@
       "publisherName": "HAMSTER Corporation"
     },
     {
-      "name": "Golf Orbit: Perfect Swing",
-      "title": "Golf Orbit: Perfect Swing",
-      "image": "https://store-images.s-microsoft.com/image/apps.6954.13532652923381086.e0074f27-f020-4aad-854a-5eacf8b90e10.4caa4d16-d243-481e-b1a0-6090e6948e9f",
-      "url": "https://www.xbox.com/en-US/games/golf-orbit-perfect-swing",
-      "releaseDate": "2026-12-11",
-      "rating": 3.0,
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+      "title": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+      "image": "https://store-images.s-microsoft.com/image/apps.45164.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.bc47b675-e365-48fb-91ad-4f5b0b14c684",
+      "url": "https://www.xbox.com/en-US/games/final-fantasy-vii-rebirth-digital-deluxe-edition",
+      "releaseDate": "2026-06-03",
+      "rating": 4.2,
       "categories": [
-        "Sports",
-        "Other"
+        "Role playing"
       ],
-      "developer": "TapNation",
-      "publisher": "QubicGames",
-      "price": 0,
+      "developer": "SQUARE ENIX CO., LTD.",
+      "publisher": "SQUARE ENIX",
+      "price": 69.99,
       "currency": "USD",
-      "productId": "9N9Q8VFJL1NF",
+      "productId": "9P83GXG3SMZM",
       "availableOn": [
-        "Handheld",
         "PC",
         "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "The sky isn't the limit. It's just the beginning!",
-      "developerName": "TapNation",
-      "publisherName": "QubicGames"
-    },
-    {
-      "name": "Where Winds Meet",
-      "title": "Where Winds Meet",
-      "image": "https://store-images.s-microsoft.com/image/apps.42564.14070230506579552.c6e9f089-9089-4b9a-bfba-8fbc01f63cb1.bd02e817-7536-48f6-89ed-45b293af11e1",
-      "url": "https://www.xbox.com/en-US/games/where-winds-meet",
-      "releaseDate": "2026-06-07",
-      "rating": 3.2,
-      "categories": [
-        "Role playing",
-        "Action & adventure",
-        "Fighting"
-      ],
-      "developer": "Everstone Studio",
-      "publisher": "NetEase Games",
-      "price": 0,
-      "currency": "USD",
-      "productId": "9N76QGDS5GJR",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxSeriesX"
-      ],
-      "description": "Where Winds Meet is an epic Wuxia open-world action-adventure RPG set in ancient China at the tenth century. Players will assume the role of a young sword master as they embark on a journey to uncover the mysteries of their own identity. Let the wind carry your legend on an epic journey to the East!Game requires online multiplayer and user-generated content to play on both console and PC.",
-      "developerName": "Everstone Studio",
-      "publisherName": "NetEase Games"
+      "description": "This product is the FINAL FANTASY VII REBIRTH Digital Deluxe Edition. It contains FINAL FANTASY VII REBIRTH and additional digital content.",
+      "developerName": "SQUARE ENIX CO., LTD.",
+      "publisherName": "SQUARE ENIX"
     },
     {
       "name": "Roll in Paradise",
@@ -1299,30 +1451,6 @@
       "publisherName": "DERIK D.F"
     },
     {
-      "name": "007 First Light - Free Starter Pack",
-      "title": "007 First Light - Free Starter Pack",
-      "image": "https://store-images.s-microsoft.com/image/apps.127.14250665590583623.131f1441-95cb-4c2b-ab16-94fc87cfdb7a.3dfa3eee-8d77-490c-8008-62613bf7bcc2",
-      "url": "https://www.xbox.com/en-US/games/007-first-light-free-starter-pack",
-      "releaseDate": "2026-11-04",
-      "rating": 4.3,
-      "categories": [
-        "Action & adventure"
-      ],
-      "developer": "IO Interactive A/S",
-      "publisher": "IO Interactive A/S",
-      "price": 0,
-      "currency": "USD",
-      "productId": "9PL3KW681MSD",
-      "availableOn": [
-        "PC",
-        "XCloud",
-        "XboxSeriesX"
-      ],
-      "description": "Get the 007 First Light Free Starter Pack, and step into the world of espionage for FREE.\n\nExperience the opening chapter in Iceland, and discover the beginnings of this re-imagined origin story of James Bond.",
-      "developerName": "IO Interactive A/S",
-      "publisherName": "IO Interactive A/S"
-    },
-    {
       "name": "My Life: Safari Vet",
       "title": "My Life: Safari Vet",
       "image": "https://store-images.s-microsoft.com/image/apps.25371.13722533835869585.2dbbc5ef-a83b-4b31-a5dd-c538a787f85b.b697c6c3-1d00-4d31-8f36-cfc111c8e56d",
@@ -1347,60 +1475,6 @@
       "description": "A lion cub needs your help – quick! Grab your vet bag and set off on a wild safari adventure! Examine animals, nurse them back to health, and discover Africa’s amazing wildlife. On foot or in your jeep, your next exciting animal rescue is just around the corner!",
       "developerName": "Raylight Games S.r.l.s.",
       "publisherName": "Markt+Technik Verlag GmbH"
-    },
-    {
-      "name": "Kukoos: Lost Pets",
-      "title": "Kukoos: Lost Pets",
-      "image": "https://store-images.s-microsoft.com/image/apps.21936.13609329697037442.794b623d-b985-4c8f-93cb-ab33fcf4a251.bb1caaf3-2b83-4198-9667-3778be3a1ade",
-      "url": "https://www.xbox.com/en-US/games/kukoos-lost-pets",
-      "releaseDate": "2026-12-15",
-      "rating": 0.0,
-      "categories": [
-        "Classics",
-        "Family & kids",
-        "Platformer"
-      ],
-      "developer": "Petit Fabrik",
-      "publisher": "Petit Fabrik ",
-      "price": 12.99,
-      "currency": "USD",
-      "productId": "9NDQZ46ZTB3W",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "In Kukoos: Lost Pets, you need to rescue the brainwashed pets and fight terrible vilains in order to restore  peace in \"The Tree\". ",
-      "developerName": "Petit Fabrik",
-      "publisherName": "Petit Fabrik "
-    },
-    {
-      "name": "Palworld",
-      "title": "Palworld",
-      "image": "https://store-images.s-microsoft.com/image/apps.30111.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.5fdce5d0-1a1e-4091-afbf-3756842ccb72",
-      "url": "https://www.xbox.com/en-US/games/palworld",
-      "releaseDate": "2024-01-19",
-      "rating": 4.2,
-      "categories": [
-        "Action & adventure",
-        "Role playing"
-      ],
-      "developer": "Pocketpair",
-      "publisher": "Pocketpair",
-      "price": 29.99,
-      "currency": "USD",
-      "productId": "9NKV34XDW014",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "You can peacefully live alongside mysterious creatures known as Pals or risk your life to drive off a ruthless poaching syndicate.",
-      "developerName": "Pocketpair",
-      "publisherName": "Pocketpair"
     },
     {
       "name": "Warriors of the Nile 2",
@@ -1429,28 +1503,31 @@
       "publisherName": "Gamirror Games"
     },
     {
-      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
-      "title": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
-      "image": "https://store-images.s-microsoft.com/image/apps.45164.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.bc47b675-e365-48fb-91ad-4f5b0b14c684",
-      "url": "https://www.xbox.com/en-US/games/final-fantasy-vii-rebirth-digital-deluxe-edition",
-      "releaseDate": "2026-06-03",
-      "rating": 4.2,
+      "name": "Kukoos: Lost Pets",
+      "title": "Kukoos: Lost Pets",
+      "image": "https://store-images.s-microsoft.com/image/apps.21936.13609329697037442.794b623d-b985-4c8f-93cb-ab33fcf4a251.bb1caaf3-2b83-4198-9667-3778be3a1ade",
+      "url": "https://www.xbox.com/en-US/games/kukoos-lost-pets",
+      "releaseDate": "2026-12-15",
+      "rating": 0.0,
       "categories": [
-        "Role playing"
+        "Classics",
+        "Family & kids",
+        "Platformer"
       ],
-      "developer": "SQUARE ENIX CO., LTD.",
-      "publisher": "SQUARE ENIX",
-      "price": 69.99,
+      "developer": "Petit Fabrik",
+      "publisher": "Petit Fabrik ",
+      "price": 12.99,
       "currency": "USD",
-      "productId": "9P83GXG3SMZM",
+      "productId": "9NDQZ46ZTB3W",
       "availableOn": [
+        "Handheld",
         "PC",
         "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "This product is the FINAL FANTASY VII REBIRTH Digital Deluxe Edition. It contains FINAL FANTASY VII REBIRTH and additional digital content.",
-      "developerName": "SQUARE ENIX CO., LTD.",
-      "publisherName": "SQUARE ENIX"
+      "description": "In Kukoos: Lost Pets, you need to rescue the brainwashed pets and fight terrible vilains in order to restore  peace in \"The Tree\". ",
+      "developerName": "Petit Fabrik",
+      "publisherName": "Petit Fabrik "
     },
     {
       "name": "Forza Horizon 5 Standard Edition",
@@ -1503,31 +1580,6 @@
       "publisherName": "Nuggets Entertainment"
     },
     {
-      "name": "Don't Fret",
-      "title": "Don't Fret",
-      "image": "https://store-images.s-microsoft.com/image/apps.48992.14014249326560006.c3d6cf58-cd26-4a4b-9422-841275d82386.182b5bf0-a8b6-4d1e-a3df-8bb93a5d9e05",
-      "url": "https://www.xbox.com/en-US/games/dont-fret",
-      "releaseDate": "2026-12-08",
-      "rating": 4.3,
-      "categories": [
-        "Action & adventure",
-        "Other"
-      ],
-      "developer": "Scary Kid Studios",
-      "publisher": "Digital Pajamas",
-      "price": 24.99,
-      "currency": "USD",
-      "productId": "9N6H2HHKDVNK",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "A sentient guitar trapped inside a nightmare music school. Hide, distract, and survive horrifying creatures as you tune your way through musical puzzles and fractured memories to uncover the truth.",
-      "developerName": "Scary Kid Studios",
-      "publisherName": "Digital Pajamas"
-    },
-    {
       "name": "War Thunder",
       "title": "War Thunder",
       "image": "https://store-images.s-microsoft.com/image/apps.24767.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.cdbd9c7a-a3a6-429d-9532-aef709f899ef",
@@ -1556,32 +1608,6 @@
       "publisherName": "Gaijin Distribution Kft"
     },
     {
-      "name": "Mad Games Tycoon 2",
-      "title": "Mad Games Tycoon 2",
-      "image": "https://store-images.s-microsoft.com/image/apps.43505.14471393334722572.9d6f8783-539b-463c-9258-b723778afba0.d77145f8-460d-487c-a548-616253e4acd2",
-      "url": "https://www.xbox.com/en-US/games/mad-games-tycoon-2",
-      "releaseDate": "2026-12-10",
-      "rating": 3.6,
-      "categories": [
-        "Simulation",
-        "Strategy",
-        "Classics"
-      ],
-      "developer": "Raylight Games S.r.l.s. ",
-      "publisher": "Markt+Technik Verlag GmbH",
-      "price": 19.99,
-      "currency": "USD",
-      "productId": "9NZQMXH46QCT",
-      "availableOn": [
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "From a studio in the garage to a gaming empire",
-      "developerName": "Raylight Games S.r.l.s. ",
-      "publisherName": "Markt+Technik Verlag GmbH"
-    },
-    {
       "name": "No More Room in Hell 2",
       "title": "No More Room in Hell 2",
       "image": "https://store-images.s-microsoft.com/image/apps.5788.14213687083064799.8ae5df44-07c8-4118-88c1-1ddb736d5d1c.14a13c97-5d24-4e14-b25e-85b5f60b9599",
@@ -1608,6 +1634,32 @@
       "publisherName": "Green Man Gaming Publishing"
     },
     {
+      "name": "Mad Games Tycoon 2",
+      "title": "Mad Games Tycoon 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.43505.14471393334722572.9d6f8783-539b-463c-9258-b723778afba0.d77145f8-460d-487c-a548-616253e4acd2",
+      "url": "https://www.xbox.com/en-US/games/mad-games-tycoon-2",
+      "releaseDate": "2026-12-10",
+      "rating": 3.7,
+      "categories": [
+        "Simulation",
+        "Strategy",
+        "Classics"
+      ],
+      "developer": "Raylight Games S.r.l.s. ",
+      "publisher": "Markt+Technik Verlag GmbH",
+      "price": 19.99,
+      "currency": "USD",
+      "productId": "9NZQMXH46QCT",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "From a studio in the garage to a gaming empire",
+      "developerName": "Raylight Games S.r.l.s. ",
+      "publisherName": "Markt+Technik Verlag GmbH"
+    },
+    {
       "name": "Minecraft Dungeons II",
       "title": "Minecraft Dungeons II",
       "image": "https://store-images.s-microsoft.com/image/apps.55764.14305479850136392.1d44bfb9-b43e-4fae-a421-d6f972529d66.0979208f-b84a-4926-8960-0358abea7f3c",
@@ -1630,6 +1682,31 @@
       "description": "The next chapter of Minecraft Dungeons begins in the fall of 2026! A new threat stirs, ready to descend upon the land and its inhabitants to cause unspeakable mayhem. Become a hero and take on foes unlike anything you’ve faced before, journey through long‑forgotten locations, and clash with the forces of evil once more! ",
       "developerName": "Mojang Studios / ‪Double Eleven Limited",
       "publisherName": "Xbox Game Studios"
+    },
+    {
+      "name": "Hell Let Loose: Vietnam",
+      "title": "Hell Let Loose: Vietnam",
+      "image": "https://store-images.s-microsoft.com/image/apps.55322.14261197412048594.b848ae61-916b-46db-b2d3-0f078b779235.cba46df0-6cfd-4e35-9b58-b6d97fcec6f6",
+      "url": "https://www.xbox.com/en-US/games/hell-let-loose-vietnam",
+      "releaseDate": "2026-08-13",
+      "rating": 3.1,
+      "categories": [
+        "Shooter"
+      ],
+      "developer": "Expression Games",
+      "publisher": "Team17",
+      "price": 39.99,
+      "currency": "USD",
+      "productId": "9PKS8XZC74X5",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxSeriesX"
+      ],
+      "description": "Step into the explosive fury of war with Hell Let Loose: Vietnam. Play a decisive role in one of the most iconic conflicts in history with expansive 50v50 player battles, where teamwork, tactics and an arsenal of destructive weapons combine to shape the battlefield in your favour.",
+      "developerName": "Expression Games",
+      "publisherName": "Team17"
     },
     {
       "name": "Chopper Strike 2",
@@ -1664,7 +1741,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.63016.14124959626173121.0daff960-d545-4e0a-ae9a-b5923c607be4.4a7f67c5-0f5b-4528-9393-9da9e4b3a0a6",
       "url": "https://www.xbox.com/en-US/games/parcel-simulator",
       "releaseDate": "2026-12-09",
-      "rating": 4.3,
+      "rating": 4.6,
       "categories": [
         "Simulation"
       ],
@@ -1683,55 +1760,54 @@
       "publisherName": "Surprise Attack Games"
     },
     {
-      "name": "Meowsical Nights: Cat Music Puzzles",
-      "title": "Meowsical Nights: Cat Music Puzzles",
-      "image": "https://store-images.s-microsoft.com/image/apps.11051.14348984622801238.58eb10ba-bdb6-49ab-8bab-0ad8f8b60536.ac5cdac1-4105-4c63-8104-8e2451d80834",
-      "url": "https://www.xbox.com/en-US/games/meowsical-nights-cat-music-puzzles",
-      "releaseDate": "2026-12-11",
-      "rating": 3.0,
+      "name": "Crimson Desert Enhanced",
+      "title": "Crimson Desert Enhanced",
+      "image": "https://store-images.s-microsoft.com/image/apps.37439.14619536583353710.9e307ff1-14c4-4d1a-813e-cef9bbad5dc5.0b920a87-5641-48d8-8077-56565c34dd2a",
+      "url": "https://www.xbox.com/en-US/games/crimson-desert-enhanced",
+      "releaseDate": "2026-03-19",
+      "rating": 4.1,
       "categories": [
-        "Music",
-        "Puzzle & trivia"
+        "Action & adventure"
       ],
-      "developer": "AVGAM",
-      "publisher": "AVGAM",
-      "price": 9.99,
+      "developer": "Pearl Abyss",
+      "publisher": "Pearl Abyss",
+      "price": 69.99,
       "currency": "USD",
-      "productId": "9PNGGCK49FXZ",
+      "productId": "9P6HVHDP2PGK",
       "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "🎵 A cozy music puzzle game where your ears are your best guide! Recreate charming songs across 20 vinyl records by picking the right cat musicians, or unleash your inner composer in Sandbox Mode with 18 talented kitties. Listen, mix, and make the crowd go wild!",
-      "developerName": "AVGAM",
-      "publisherName": "AVGAM"
-    },
-    {
-      "name": "Hell Let Loose: Vietnam",
-      "title": "Hell Let Loose: Vietnam",
-      "image": "https://store-images.s-microsoft.com/image/apps.55322.14261197412048594.b848ae61-916b-46db-b2d3-0f078b779235.cba46df0-6cfd-4e35-9b58-b6d97fcec6f6",
-      "url": "https://www.xbox.com/en-US/games/hell-let-loose-vietnam",
-      "releaseDate": "2026-08-13",
-      "rating": 3.1,
-      "categories": [
-        "Shooter"
-      ],
-      "developer": "Expression Games",
-      "publisher": "Team17",
-      "price": 39.99,
-      "currency": "USD",
-      "productId": "9PKS8XZC74X5",
-      "availableOn": [
-        "Handheld",
         "PC",
         "XCloud",
         "XboxSeriesX"
       ],
-      "description": "Step into the explosive fury of war with Hell Let Loose: Vietnam. Play a decisive role in one of the most iconic conflicts in history with expansive 50v50 player battles, where teamwork, tactics and an arsenal of destructive weapons combine to shape the battlefield in your favour.",
-      "developerName": "Expression Games",
-      "publisherName": "Team17"
+      "description": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Take on the role of the Greymane Kliff and embark on a journey across the continent to reclaim everything you've lost. Explore uncharted lands, encounter mysterious factions, and experience firsthand a world that is as breathtaking as it is merciless.",
+      "developerName": "Pearl Abyss",
+      "publisherName": "Pearl Abyss"
+    },
+    {
+      "name": "Mortal Kombat 11",
+      "title": "Mortal Kombat 11",
+      "image": "https://store-images.s-microsoft.com/image/apps.63277.70804610839547354.8da93c46-fd13-4b16-8ebe-e8e02c53d93e.9d395244-d5c3-4d17-a83d-2ff95537c0f6",
+      "url": "https://www.xbox.com/en-US/games/mortal-kombat-11",
+      "releaseDate": "2019-04-23",
+      "rating": 3.7,
+      "categories": [
+        "Fighting"
+      ],
+      "developer": "NetherRealm Studios",
+      "publisher": "Warner Bros. Games",
+      "price": 49.99,
+      "currency": "USD",
+      "productId": "BTC0L0BW6LWC",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Mortal Kombat is back and better than ever in the next evolution of the iconic franchise.",
+      "developerName": "NetherRealm Studios",
+      "publisherName": "Warner Bros. Games"
     },
     {
       "name": "Alphadia F",
@@ -1784,28 +1860,56 @@
       "publisherName": "PMH Interactive LLC"
     },
     {
-      "name": "Crimson Desert Enhanced",
-      "title": "Crimson Desert Enhanced",
-      "image": "https://store-images.s-microsoft.com/image/apps.37439.14619536583353710.9e307ff1-14c4-4d1a-813e-cef9bbad5dc5.0b920a87-5641-48d8-8077-56565c34dd2a",
-      "url": "https://www.xbox.com/en-US/games/crimson-desert-enhanced",
-      "releaseDate": "2026-03-19",
-      "rating": 4.1,
+      "name": "Meowsical Nights: Cat Music Puzzles",
+      "title": "Meowsical Nights: Cat Music Puzzles",
+      "image": "https://store-images.s-microsoft.com/image/apps.11051.14348984622801238.58eb10ba-bdb6-49ab-8bab-0ad8f8b60536.ac5cdac1-4105-4c63-8104-8e2451d80834",
+      "url": "https://www.xbox.com/en-US/games/meowsical-nights-cat-music-puzzles",
+      "releaseDate": "2026-12-11",
+      "rating": 3.0,
       "categories": [
-        "Action & adventure"
+        "Music",
+        "Puzzle & trivia"
       ],
-      "developer": "Pearl Abyss",
-      "publisher": "Pearl Abyss",
-      "price": 69.99,
+      "developer": "AVGAM",
+      "publisher": "AVGAM",
+      "price": 9.99,
       "currency": "USD",
-      "productId": "9P6HVHDP2PGK",
+      "productId": "9PNGGCK49FXZ",
       "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "🎵 A cozy music puzzle game where your ears are your best guide! Recreate charming songs across 20 vinyl records by picking the right cat musicians, or unleash your inner composer in Sandbox Mode with 18 talented kitties. Listen, mix, and make the crowd go wild!",
+      "developerName": "AVGAM",
+      "publisherName": "AVGAM"
+    },
+    {
+      "name": "Phasmophobia (Game Preview)",
+      "title": "Phasmophobia (Game Preview)",
+      "image": "https://store-images.s-microsoft.com/image/apps.33584.14020606539089642.f080e5a8-2e29-4355-a9e1-8aad7f690719.a1542887-8020-4f6b-9763-29974a964b92",
+      "url": "https://www.xbox.com/en-US/games/phasmophobia-(game-preview)",
+      "releaseDate": "9998-12-30",
+      "rating": 4.3,
+      "categories": [
+        "Puzzle & trivia",
+        "Other"
+      ],
+      "developer": "Kinetic Games",
+      "publisher": "Kinetic Games",
+      "price": 19.99,
+      "currency": "USD",
+      "productId": "9N6D60SBZN05",
+      "availableOn": [
+        "Handheld",
         "PC",
         "XCloud",
         "XboxSeriesX"
       ],
-      "description": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Take on the role of the Greymane Kliff and embark on a journey across the continent to reclaim everything you've lost. Explore uncharted lands, encounter mysterious factions, and experience firsthand a world that is as breathtaking as it is merciless.",
-      "developerName": "Pearl Abyss",
-      "publisherName": "Pearl Abyss"
+      "description": "This game is a work in progress. It may or may not change over time or release as a final product. Purchase only if you are comfortable with the current state of the unfinished game.\n\nPhasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
+      "developerName": "Kinetic Games",
+      "publisherName": "Kinetic Games"
     },
     {
       "name": "Veilwaste",
@@ -1836,32 +1940,6 @@
       "publisherName": "YUME GAME STUDIO"
     },
     {
-      "name": "Mortal Kombat 11",
-      "title": "Mortal Kombat 11",
-      "image": "https://store-images.s-microsoft.com/image/apps.63277.70804610839547354.8da93c46-fd13-4b16-8ebe-e8e02c53d93e.9d395244-d5c3-4d17-a83d-2ff95537c0f6",
-      "url": "https://www.xbox.com/en-US/games/mortal-kombat-11",
-      "releaseDate": "2019-04-23",
-      "rating": 3.7,
-      "categories": [
-        "Fighting"
-      ],
-      "developer": "NetherRealm Studios",
-      "publisher": "Warner Bros. Games",
-      "price": 49.99,
-      "currency": "USD",
-      "productId": "BTC0L0BW6LWC",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Mortal Kombat is back and better than ever in the next evolution of the iconic franchise.",
-      "developerName": "NetherRealm Studios",
-      "publisherName": "Warner Bros. Games"
-    },
-    {
       "name": "Full Throttle all American Racing",
       "title": "Full Throttle all American Racing",
       "image": "https://store-images.s-microsoft.com/image/apps.23846.14251497960064942.21bf4072-d05c-4bf4-98d1-e82ce7200c10.1b2852b7-37f4-4cec-9123-1181ed1476de",
@@ -1885,6 +1963,31 @@
       "description": "Drive in both land and water in this challenging race.",
       "developerName": "Piko",
       "publisherName": "Ratalaika Games S.L."
+    },
+    {
+      "name": "Halo Infinite",
+      "title": "Halo Infinite",
+      "image": "https://store-images.s-microsoft.com/image/apps.30769.13727851868390641.270e98c5-0c6a-4ce0-81ab-e78c700bf4b5.092f9454-fee6-43b1-94e3-802dd0067d8b",
+      "url": "https://www.xbox.com/en-US/games/halo-infinite",
+      "releaseDate": "2021-12-08",
+      "rating": 3.2,
+      "categories": [
+        "Shooter"
+      ],
+      "developer": "343 Industries",
+      "publisher": "Xbox Game Studios",
+      "price": 59.99,
+      "currency": "USD",
+      "productId": "9NP1P1WFS0LB",
+      "availableOn": [
+        "PC",
+        "XCloud",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "From one of gaming's most iconic sagas, Halo is bigger than ever with a dynamic free to play multiplayer experience.  ",
+      "developerName": "343 Industries",
+      "publisherName": "Xbox Game Studios"
     },
     {
       "name": "Haunted Places: The Paranormal Jigsaw Archives",
@@ -1914,30 +2017,6 @@
       "publisherName": "My Night Sun Games"
     },
     {
-      "name": "YAMIGATARI: FOR3ST",
-      "title": "YAMIGATARI: FOR3ST",
-      "image": "https://store-images.s-microsoft.com/image/apps.5233.14291943289984965.512cadf8-6da5-430e-bcb8-d8a25495b746.311b3aa1-8a16-479a-a193-b5669159dbf2",
-      "url": "https://www.xbox.com/en-US/games/yamigatari-for3st",
-      "releaseDate": "2026-12-09",
-      "rating": 5.0,
-      "categories": [
-        "Action & adventure"
-      ],
-      "developer": "Eastasiasoft Limited, Red Ego Games",
-      "publisher": "Eastasiasoft Limited",
-      "price": 9.99,
-      "currency": "USD",
-      "productId": "9PMSKJT9JZ22",
-      "availableOn": [
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "",
-      "developerName": "Eastasiasoft Limited, Red Ego Games",
-      "publisherName": "Eastasiasoft Limited"
-    },
-    {
       "name": "Alphadia F Special Edition",
       "title": "Alphadia F Special Edition",
       "image": "https://store-images.s-microsoft.com/image/apps.25180.14510774018794196.c977fc3d-a1fd-494e-a6a9-16ae30fcff5a.b5cd4bb2-e26e-414f-a40e-5001279a5635",
@@ -1960,110 +2039,6 @@
       "description": "Awaken the power of energi in a classic fantasy RPG adventure!",
       "developerName": "Exe Create Inc.",
       "publisherName": "KEMCO"
-    },
-    {
-      "name": "Phasmophobia (Game Preview)",
-      "title": "Phasmophobia (Game Preview)",
-      "image": "https://store-images.s-microsoft.com/image/apps.33584.14020606539089642.f080e5a8-2e29-4355-a9e1-8aad7f690719.a1542887-8020-4f6b-9763-29974a964b92",
-      "url": "https://www.xbox.com/en-US/games/phasmophobia-(game-preview)",
-      "releaseDate": "9998-12-30",
-      "rating": 4.3,
-      "categories": [
-        "Puzzle & trivia",
-        "Other"
-      ],
-      "developer": "Kinetic Games",
-      "publisher": "Kinetic Games",
-      "price": 19.99,
-      "currency": "USD",
-      "productId": "9N6D60SBZN05",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxSeriesX"
-      ],
-      "description": "This game is a work in progress. It may or may not change over time or release as a final product. Purchase only if you are comfortable with the current state of the unfinished game.\n\nPhasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
-      "developerName": "Kinetic Games",
-      "publisherName": "Kinetic Games"
-    },
-    {
-      "name": "Halo Infinite",
-      "title": "Halo Infinite",
-      "image": "https://store-images.s-microsoft.com/image/apps.30769.13727851868390641.270e98c5-0c6a-4ce0-81ab-e78c700bf4b5.092f9454-fee6-43b1-94e3-802dd0067d8b",
-      "url": "https://www.xbox.com/en-US/games/halo-infinite",
-      "releaseDate": "2021-12-08",
-      "rating": 3.2,
-      "categories": [
-        "Shooter"
-      ],
-      "developer": "343 Industries",
-      "publisher": "Xbox Game Studios",
-      "price": 59.99,
-      "currency": "USD",
-      "productId": "9NP1P1WFS0LB",
-      "availableOn": [
-        "PC",
-        "XCloud",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "From one of gaming's most iconic sagas, Halo is bigger than ever with a dynamic free to play multiplayer experience.  ",
-      "developerName": "343 Industries",
-      "publisherName": "Xbox Game Studios"
-    },
-    {
-      "name": "Donut Dodo",
-      "title": "Donut Dodo",
-      "image": "https://store-images.s-microsoft.com/image/apps.25090.14075363524429895.5fad3041-5c5c-4a05-9d0a-7cb828cb86c8.add394a2-064a-444c-bf59-4ab59e771bce",
-      "url": "https://www.xbox.com/en-US/games/donut-dodo",
-      "releaseDate": "2026-12-10",
-      "rating": 5.0,
-      "categories": [
-        "Classics",
-        "Platformer",
-        "Family & kids",
-        "Action & adventure"
-      ],
-      "developer": "pixel games SARL-S",
-      "publisher": "pixel games SARL-S",
-      "price": 9.99,
-      "currency": "USD",
-      "productId": "9P94HKDWMRD4",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "If a long-lost arcade game from 1983 resurfaced today, it would be Donut Dodo - a classic 2D platformer from the golden era, tough as nails and challenging for the whole family! Ready to top the high score table?",
-      "developerName": "pixel games SARL-S",
-      "publisherName": "pixel games SARL-S"
-    },
-    {
-      "name": "Brew & Dash",
-      "title": "Brew & Dash",
-      "image": "https://store-images.s-microsoft.com/image/apps.34100.13736709741471781.8a5120ce-ba1c-4872-8f5f-5d8e024fb116.7032506f-9bab-4008-958b-6edd6ca7bdb8",
-      "url": "https://www.xbox.com/en-US/games/brew-&-dash",
-      "releaseDate": "2026-12-11",
-      "rating": 3.0,
-      "categories": [
-        "Action & adventure",
-        "Platformer"
-      ],
-      "developer": "Boitata Game Studio",
-      "publisher": "Alchemy Games",
-      "price": 2.99,
-      "currency": "USD",
-      "productId": "9NNL4HC45BL6",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Run, dodge, and brew magic in a witch's adventure!",
-      "developerName": "Boitata Game Studio",
-      "publisherName": "Alchemy Games"
     },
     {
       "name": "KINGDOM HEARTS Collection [I～III]",
@@ -2113,34 +2088,6 @@
       "description": "The Blood of Dawnwalker is an open-world dark fantasy action RPG set in 14th-century Europe. You play as Coen, human by day and vampire by night, fighting to save your family in a story shaped by your actions and the secrets you uncover.",
       "developerName": "Rebel Wolves",
       "publisherName": "Bandai Namco Entertainment Europe S.A.S."
-    },
-    {
-      "name": "Halver",
-      "title": "Halver",
-      "image": "https://store-images.s-microsoft.com/image/apps.28969.14101074473383710.3c54dfce-0253-4327-bd50-d06e13dee015.6d875c98-b0f2-4739-b5cc-a337fa2a9c2e",
-      "url": "https://www.xbox.com/en-US/games/halver",
-      "releaseDate": "2026-12-10",
-      "rating": 0.0,
-      "categories": [
-        "Puzzle & trivia",
-        "Action & adventure",
-        "Platformer",
-        "Family & kids"
-      ],
-      "developer": "Gologames",
-      "publisher": "Sobaka Studio",
-      "price": 9.99,
-      "currency": "USD",
-      "productId": "9P7SXXVTGFSP",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Halve the blocks into two equal parts and solve the unique puzzles in a game with a blueprint visual style and meditative music.",
-      "developerName": "Gologames",
-      "publisherName": "Sobaka Studio"
     },
     {
       "name": "Dune: Awakening",
@@ -2197,29 +2144,57 @@
       "publisherName": "Red Barrels - Montreal"
     },
     {
-      "name": "Wish Upon a Llama",
-      "title": "Wish Upon a Llama",
-      "image": "https://store-images.s-microsoft.com/image/apps.38925.14244209838448419.8da652ad-2c4e-4fb7-b2cc-abd0d2fd079f.db0a02c1-ef9c-43be-af78-77118d5f7533",
-      "url": "https://www.xbox.com/en-US/games/wish-upon-a-llama",
-      "releaseDate": "2026-12-09",
-      "rating": 2.5,
+      "name": "Donut Dodo",
+      "title": "Donut Dodo",
+      "image": "https://store-images.s-microsoft.com/image/apps.25090.14075363524429895.5fad3041-5c5c-4a05-9d0a-7cb828cb86c8.add394a2-064a-444c-bf59-4ab59e771bce",
+      "url": "https://www.xbox.com/en-US/games/donut-dodo",
+      "releaseDate": "2026-12-10",
+      "rating": 5.0,
       "categories": [
+        "Classics",
+        "Platformer",
+        "Family & kids",
         "Action & adventure"
       ],
-      "developer": "Millionhare Studios",
-      "publisher": "Whitethorn Games",
-      "price": 19.99,
+      "developer": "pixel games SARL-S",
+      "publisher": "pixel games SARL-S",
+      "price": 9.99,
       "currency": "USD",
-      "productId": "9PH2HJHP36S4",
+      "productId": "9P94HKDWMRD4",
       "availableOn": [
         "Handheld",
         "PC",
         "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "Wish Upon A Llama is a cozy life sim RPG for animal lovers! As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals. Get to know the townsfolk, build lasting friendships, and perhaps discover romance. Adventure awaits!",
-      "developerName": "Millionhare Studios",
-      "publisherName": "Whitethorn Games"
+      "description": "If a long-lost arcade game from 1983 resurfaced today, it would be Donut Dodo - a classic 2D platformer from the golden era, tough as nails and challenging for the whole family! Ready to top the high score table?",
+      "developerName": "pixel games SARL-S",
+      "publisherName": "pixel games SARL-S"
+    },
+    {
+      "name": "Brew & Dash",
+      "title": "Brew & Dash",
+      "image": "https://store-images.s-microsoft.com/image/apps.34100.13736709741471781.8a5120ce-ba1c-4872-8f5f-5d8e024fb116.7032506f-9bab-4008-958b-6edd6ca7bdb8",
+      "url": "https://www.xbox.com/en-US/games/brew-&-dash",
+      "releaseDate": "2026-12-11",
+      "rating": 3.0,
+      "categories": [
+        "Action & adventure",
+        "Platformer"
+      ],
+      "developer": "Boitata Game Studio",
+      "publisher": "Alchemy Games",
+      "price": 2.99,
+      "currency": "USD",
+      "productId": "9NNL4HC45BL6",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Run, dodge, and brew magic in a witch's adventure!",
+      "developerName": "Boitata Game Studio",
+      "publisherName": "Alchemy Games"
     },
     {
       "name": "Active Matter",
@@ -2247,29 +2222,57 @@
       "publisherName": "Gaijin Distribution Kft"
     },
     {
-      "name": "Raider Kid and the Ruby Chest",
-      "title": "Raider Kid and the Ruby Chest",
-      "image": "https://store-images.s-microsoft.com/image/apps.1487.14367075651705113.4c27b3b2-cb73-4718-9b39-dfca53fe0fc0.1fe61efc-a811-439e-8866-83e119859567",
-      "url": "https://www.xbox.com/en-US/games/raider-kid-and-the-ruby-chest",
-      "releaseDate": "2026-12-08",
-      "rating": 5.0,
+      "name": "Halver",
+      "title": "Halver",
+      "image": "https://store-images.s-microsoft.com/image/apps.28969.14101074473383710.3c54dfce-0253-4327-bd50-d06e13dee015.6d875c98-b0f2-4739-b5cc-a337fa2a9c2e",
+      "url": "https://www.xbox.com/en-US/games/halver",
+      "releaseDate": "2026-12-10",
+      "rating": 0.0,
       "categories": [
+        "Puzzle & trivia",
         "Action & adventure",
-        "Other"
+        "Platformer",
+        "Family & kids"
       ],
-      "developer": "Cacareco Games",
-      "publisher": "Finite Reflection Studios",
-      "price": 7.99,
+      "developer": "Gologames",
+      "publisher": "Sobaka Studio",
+      "price": 9.99,
       "currency": "USD",
-      "productId": "9NSJ5MJ0H1R0",
+      "productId": "9P7SXXVTGFSP",
       "availableOn": [
         "Handheld",
         "PC",
+        "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "Sneak away from your boring family vacation and delve into ANCIENT RUINS! Borrow equipment from dead explorers and uncover the secrets of a lost civilization as you leave your parents worried sick. WARNING: The Ruby Chest may contain traces of an ancient curse (and gluten).",
-      "developerName": "Cacareco Games",
-      "publisherName": "Finite Reflection Studios"
+      "description": "Halve the blocks into two equal parts and solve the unique puzzles in a game with a blueprint visual style and meditative music.",
+      "developerName": "Gologames",
+      "publisherName": "Sobaka Studio"
+    },
+    {
+      "name": "Wish Upon a Llama",
+      "title": "Wish Upon a Llama",
+      "image": "https://store-images.s-microsoft.com/image/apps.38925.14244209838448419.8da652ad-2c4e-4fb7-b2cc-abd0d2fd079f.db0a02c1-ef9c-43be-af78-77118d5f7533",
+      "url": "https://www.xbox.com/en-US/games/wish-upon-a-llama",
+      "releaseDate": "2026-12-09",
+      "rating": 2.5,
+      "categories": [
+        "Action & adventure"
+      ],
+      "developer": "Millionhare Studios",
+      "publisher": "Whitethorn Games",
+      "price": 19.99,
+      "currency": "USD",
+      "productId": "9PH2HJHP36S4",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Wish Upon A Llama is a cozy life sim RPG for animal lovers! As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals. Get to know the townsfolk, build lasting friendships, and perhaps discover romance. Adventure awaits!",
+      "developerName": "Millionhare Studios",
+      "publisherName": "Whitethorn Games"
     },
     {
       "name": "Arcade Archives 2 FRONT LINE",
@@ -4061,10 +4064,10 @@
       "publisherName": "CAPCOM CO., LTD."
     },
     {
-      "name": "HITMAN World of Assassination",
-      "title": "HITMAN World of Assassination",
-      "image": "https://store-images.s-microsoft.com/image/apps.9829.13747708785346246.6bc8ee0e-b88d-481b-8546-cb51e9b091ef.7053a95c-566e-4b5d-91ee-d020b721a518",
-      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination",
+      "name": "HITMAN World of Assassination Part One",
+      "title": "HITMAN World of Assassination Part One",
+      "image": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e",
+      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-part-one",
       "releaseDate": "2022-01-20",
       "rating": 3.6,
       "categories": [
@@ -4080,7 +4083,7 @@
         "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "Become Agent 47 in the ultimate spy-thriller adventure across more than 20 locations.\n\nHITMAN World of Assassination brings together the best of HITMAN, HITMAN 2 and HITMAN 3, including the main campaign, contracts mode, escalations, elusive target arcades and HITMAN: Freelancer.",
+      "description": "Step into the shoes of Agent 47 and explore the six iconic locations from HITMAN (2016) in Part One of HITMAN World of Assassination.",
       "developerName": "IO Interactive A/S",
       "publisherName": "IO Interactive A/S"
     },
@@ -6496,10 +6499,10 @@
       "publisherName": "GamePoc LTD"
     },
     {
-      "name": "HITMAN World of Assassination Deluxe Edition",
-      "title": "HITMAN World of Assassination Deluxe Edition",
-      "image": "https://store-images.s-microsoft.com/image/apps.31989.13531652761906542.ed7e8b43-73b9-407d-8672-460afe774dcc.e6078a50-0c17-4986-90cb-f9155a2ac030",
-      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-deluxe-edition",
+      "name": "HITMAN World of Assassination Part One",
+      "title": "HITMAN World of Assassination Part One",
+      "image": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e",
+      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-part-one",
       "releaseDate": "2023-12-05",
       "rating": 3.4,
       "categories": [
@@ -6515,7 +6518,7 @@
         "XboxOne",
         "XboxSeriesX"
       ],
-      "description": "Step into the shoes of Agent 47 in the definitive World of Assassination collection. Featuring over 20 iconic locations, hundreds of challenges, and all premium downloadable content in one definitive package. ",
+      "description": "Step into the shoes of Agent 47 and explore the six iconic locations from HITMAN (2016) in Part One of HITMAN World of Assassination.",
       "developerName": "IO Interactive A/S",
       "publisherName": "IO Interactive A/S"
     },
@@ -7294,7 +7297,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.44663.14200926229907441.ad41dfca-7a64-4dc9-b07b-4d47f74dcec4.725afedd-91ba-4388-aea9-b339c2e0957a",
       "url": "https://www.xbox.com/en-US/games/control-resonant-digital-deluxe-edition",
       "releaseDate": "2026-09-24",
-      "rating": 4.6,
+      "rating": 4.5,
       "categories": [
         "Action & adventure"
       ],
@@ -9017,7 +9020,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.62095.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.ac8d967b-e6a8-4266-9772-54191be524e6",
       "url": "https://www.xbox.com/en-US/games/freestyle-football-2-standard-edition",
       "releaseDate": "2026-12-03",
-      "rating": 3.2,
+      "rating": 3.1,
       "categories": [
         "Sports"
       ],
@@ -9549,7 +9552,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.59671.14361720280553392.d5782424-9a0d-432c-907a-62ba8a959fc4.8b16194e-e646-47c2-a743-283eb3f55354",
       "url": "https://www.xbox.com/en-US/games/the-jackbox-party-pack-12",
       "releaseDate": "2026-10-15",
-      "rating": 3.5,
+      "rating": 3.1,
       "categories": [
         "Puzzle & trivia",
         "Family & kids",
@@ -10473,6 +10476,31 @@
       "publisherName": "Seaven Studio"
     },
     {
+      "name": "Don't Fret",
+      "title": "Don't Fret",
+      "image": "https://store-images.s-microsoft.com/image/apps.48992.14014249326560006.c3d6cf58-cd26-4a4b-9422-841275d82386.182b5bf0-a8b6-4d1e-a3df-8bb93a5d9e05",
+      "url": "https://www.xbox.com/en-US/games/dont-fret",
+      "releaseDate": "2026-12-08",
+      "rating": 4.4,
+      "categories": [
+        "Action & adventure",
+        "Other"
+      ],
+      "developer": "Scary Kid Studios",
+      "publisher": "Digital Pajamas",
+      "price": 24.99,
+      "currency": "USD",
+      "productId": "9N6H2HHKDVNK",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "A sentient guitar trapped inside a nightmare music school. Hide, distract, and survive horrifying creatures as you tune your way through musical puzzles and fractured memories to uncover the truth.",
+      "developerName": "Scary Kid Studios",
+      "publisherName": "Digital Pajamas"
+    },
+    {
       "name": "Drug Dealer Simulator 2",
       "title": "Drug Dealer Simulator 2",
       "image": "https://store-images.s-microsoft.com/image/apps.63797.13663699998826353.f72e8483-e36a-4813-8e28-1d4b945771bb.cac93dea-cece-4621-b1b3-359d83371d0f",
@@ -10605,7 +10633,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.12562.14372694786244711.e8cf0d0f-78ea-4b31-933b-698284d66c39.fd6785cb-78d9-4311-90ae-e2f283808deb",
       "url": "https://www.xbox.com/en-US/games/weed-supermarket-simulator",
       "releaseDate": "2026-11-12",
-      "rating": 4.3,
+      "rating": 4.4,
       "categories": [
         "Simulation",
         "Other"
@@ -10656,7 +10684,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.49365.14393113715715310.9bff18a2-9f3c-4696-b6d4-22c4cadf1926.38e33746-bd7b-458e-b53d-6267b525afd3",
       "url": "https://www.xbox.com/en-US/games/breath-of-life",
       "releaseDate": "2026-12-04",
-      "rating": 2.9,
+      "rating": 2.8,
       "categories": [
         "Role playing",
         "Action & adventure",
@@ -11273,7 +11301,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.48762.14257629622536824.7ae5f381-bcdf-4fa8-b97f-cc953530aeb5.b6f0cdca-cb7d-42f7-89ce-27ca0dd415b4",
       "url": "https://www.xbox.com/en-US/games/chained-beasts",
       "releaseDate": "2026-10-15",
-      "rating": 3.6,
+      "rating": 3.7,
       "categories": [
         "Action & adventure",
         "Fighting"
@@ -12240,7 +12268,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.46062.13635458213452841.45b8e856-b2dd-47ac-944a-1447830e0663.a6d58058-3d50-47e1-98b1-8958a69ef3b3",
       "url": "https://www.xbox.com/en-US/games/mixtape",
       "releaseDate": "2026-05-07",
-      "rating": 3.0,
+      "rating": 3.1,
       "categories": [
         "Action & adventure",
         "Music",
@@ -14931,7 +14959,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.10326.14610383036680935.377e72ec-f166-4e5c-992e-9c4ba9acecc0.4f33e854-e535-4538-a48a-35bb782b19e8",
       "url": "https://www.xbox.com/en-US/games/hell-is-us-deluxe-edition",
       "releaseDate": "2025-09-04",
-      "rating": 3.8,
+      "rating": 3.9,
       "categories": [
         "Action & adventure"
       ],
@@ -15674,7 +15702,7 @@
     {
       "name": "HITMAN World of Assassination Part One",
       "title": "HITMAN World of Assassination Part One",
-      "image": "https://store-images.s-microsoft.com/image/apps.30275.14422839387749660.ef06424a-d2c8-4db4-83e7-6cbeeddfb73f.59ee336e-b1fa-4a01-860c-50f94b724d68",
+      "image": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e",
       "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-part-one",
       "releaseDate": "2023-12-18",
       "rating": 3.4,
@@ -17793,7 +17821,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.56372.14341930868846472.5dad23fe-a290-4a10-87c9-0955529ae992.0d5a791b-25b7-43a5-b688-c486c9dee086",
       "url": "https://www.xbox.com/en-US/games/survival-machine",
       "releaseDate": "2026-12-04",
-      "rating": 2.2,
+      "rating": 2.4,
       "categories": [
         "Action & adventure",
         "Shooter"
@@ -21157,7 +21185,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.26830.13999668640054081.9f1f9af2-9a3d-4df9-a6d4-23acb991faf5.d16cd331-4fcd-44c5-bbca-7d94fb22a58e",
       "url": "https://www.xbox.com/en-US/games/puzzle-galaxy-xbox-edition",
       "releaseDate": "2025-12-26",
-      "rating": 3.0,
+      "rating": 3.1,
       "categories": [
         "Puzzle & trivia",
         "Family & kids"
@@ -22454,6 +22482,30 @@
       "description": "Your daughter has been kidnapped. Enter a nightmare to save her, survive what hunts you, and uncover the Red Nun’s truth through retrocognition, mirror abilities and moth manipulation. A modern return to classic survival horror with an Italian neo-giallo twist.",
       "developerName": "Stormind Games ",
       "publisherName": "Stormind Games, Soft Source  "
+    },
+    {
+      "name": "YAMIGATARI: FOR3ST",
+      "title": "YAMIGATARI: FOR3ST",
+      "image": "https://store-images.s-microsoft.com/image/apps.5233.14291943289984965.512cadf8-6da5-430e-bcb8-d8a25495b746.311b3aa1-8a16-479a-a193-b5669159dbf2",
+      "url": "https://www.xbox.com/en-US/games/yamigatari-for3st",
+      "releaseDate": "2026-12-09",
+      "rating": 5.0,
+      "categories": [
+        "Action & adventure"
+      ],
+      "developer": "Eastasiasoft Limited, Red Ego Games",
+      "publisher": "Eastasiasoft Limited",
+      "price": 9.99,
+      "currency": "USD",
+      "productId": "9PMSKJT9JZ22",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "",
+      "developerName": "Eastasiasoft Limited, Red Ego Games",
+      "publisherName": "Eastasiasoft Limited"
     },
     {
       "name": "Star Fire: Eternal Cycle",
@@ -24682,7 +24734,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.21047.14222046295070672.36de82ad-cc0a-49b0-96e4-a465e7b4033f.4bb53f01-dbc3-4d5a-80d9-8e216b6a78c6",
       "url": "https://www.xbox.com/en-US/games/duskfade",
       "releaseDate": "2026-08-13",
-      "rating": 4.8,
+      "rating": 4.7,
       "categories": [
         "Platformer",
         "Action & adventure"
@@ -27266,7 +27318,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.46037.14197292220554013.584a8e74-7b0c-4afd-9efe-b66b130a978c.ba9d5d25-387d-45ea-8910-0ce06bc3958a",
       "url": "https://www.xbox.com/en-US/games/grand-vegas-casino",
       "releaseDate": "2026-06-17",
-      "rating": 3.3,
+      "rating": 3.4,
       "categories": [
         "Casino",
         "Puzzle & trivia",
@@ -32922,7 +32974,6 @@
       "availableOn": [
         "Handheld",
         "PC",
-        "XboxOne",
         "XboxSeriesX"
       ],
       "description": "Sharpen your machete and grab your friends. Arizona Sunshine® brings its award-winning zombie apocalypse to explosive third-person action, featuring online and split-screen co-op, brutal combat, dark humor, and Buddy, your loyal zombie-chomping canine companion.",
@@ -37805,6 +37856,31 @@
       "publisherName": "Fellow Traveller"
     },
     {
+      "name": "Raider Kid and the Ruby Chest",
+      "title": "Raider Kid and the Ruby Chest",
+      "image": "https://store-images.s-microsoft.com/image/apps.1487.14367075651705113.4c27b3b2-cb73-4718-9b39-dfca53fe0fc0.1fe61efc-a811-439e-8866-83e119859567",
+      "url": "https://www.xbox.com/en-US/games/raider-kid-and-the-ruby-chest",
+      "releaseDate": "2026-12-08",
+      "rating": 5.0,
+      "categories": [
+        "Action & adventure",
+        "Other"
+      ],
+      "developer": "Cacareco Games",
+      "publisher": "Finite Reflection Studios",
+      "price": 7.99,
+      "currency": "USD",
+      "productId": "9NSJ5MJ0H1R0",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Sneak away from your boring family vacation and delve into ANCIENT RUINS! Borrow equipment from dead explorers and uncover the secrets of a lost civilization as you leave your parents worried sick. WARNING: The Ruby Chest may contain traces of an ancient curse (and gluten).",
+      "developerName": "Cacareco Games",
+      "publisherName": "Finite Reflection Studios"
+    },
+    {
       "name": "Kunitsu-Gami: Path of the Goddess",
       "title": "Kunitsu-Gami: Path of the Goddess",
       "image": "https://store-images.s-microsoft.com/image/apps.21937.14165819607364549.f3c32f2d-bd97-40ba-91aa-3c1d1d534464.d9eb78b6-6fe8-40e1-8803-bb7cb6c182ab",
@@ -40879,6 +40955,32 @@
       "publisherName": "Funcom"
     },
     {
+      "name": "ACA NEOGEO STREET HOOP",
+      "title": "ACA NEOGEO STREET HOOP",
+      "image": "https://store-images.s-microsoft.com/image/apps.39867.69192400665741237.354290ac-4f83-40c6-a004-d56deb07b53c.39f1cb53-3aba-4aa4-b854-48d1418ecac4",
+      "url": "https://www.xbox.com/en-US/games/aca-neogeo-street-hoop",
+      "releaseDate": "2017-11-09",
+      "rating": 3.5,
+      "categories": [
+        "Sports",
+        "Classics"
+      ],
+      "developer": "HAMSTER Corporation",
+      "publisher": "HAMSTER Corporation",
+      "price": 7.99,
+      "currency": "USD",
+      "productId": "BQLNJS14G8K4",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "STREET HOOP is a street basketball game released by Data East in 1994. Pick a team from the 10 competing countries and aim to be the world's best. In addition to a variety of techniques, power can be charged and released for flashy super dunk shots, making for exhilarating street basketball.",
+      "developerName": "HAMSTER Corporation",
+      "publisherName": "HAMSTER Corporation"
+    },
+    {
       "name": "My Time at Sandrock",
       "title": "My Time at Sandrock",
       "image": "https://store-images.s-microsoft.com/image/apps.50888.13907683889228979.59937977-1a57-4871-afde-66c690b605c2.41dc39cf-d89c-48c5-81f3-d686030eb72e",
@@ -40905,32 +41007,6 @@
       "description": "",
       "developerName": "",
       "publisherName": "PM-Studios, Inc."
-    },
-    {
-      "name": "ACA NEOGEO STREET HOOP",
-      "title": "ACA NEOGEO STREET HOOP",
-      "image": "https://store-images.s-microsoft.com/image/apps.39867.69192400665741237.354290ac-4f83-40c6-a004-d56deb07b53c.39f1cb53-3aba-4aa4-b854-48d1418ecac4",
-      "url": "https://www.xbox.com/en-US/games/aca-neogeo-street-hoop",
-      "releaseDate": "2017-11-09",
-      "rating": 3.5,
-      "categories": [
-        "Sports",
-        "Classics"
-      ],
-      "developer": "HAMSTER Corporation",
-      "publisher": "HAMSTER Corporation",
-      "price": 7.99,
-      "currency": "USD",
-      "productId": "BQLNJS14G8K4",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "STREET HOOP is a street basketball game released by Data East in 1994. Pick a team from the 10 competing countries and aim to be the world's best. In addition to a variety of techniques, power can be charged and released for flashy super dunk shots, making for exhilarating street basketball.",
-      "developerName": "HAMSTER Corporation",
-      "publisherName": "HAMSTER Corporation"
     },
     {
       "name": "Allison's Diary: Rebirth",
@@ -41097,7 +41173,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.63848.13832034312221206.5f7385a5-309d-42e5-88dd-ad00dd9ad6ed.f97bc132-f9c2-4aff-911c-cce4a45febf7",
       "url": "https://www.xbox.com/en-US/games/detective-rainy-night",
       "releaseDate": "2025-12-04",
-      "rating": 4.1,
+      "rating": 4.2,
       "categories": [
         "Action & adventure",
         "Puzzle & trivia"
@@ -41226,7 +41302,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.32370.14193947907666869.12018f4e-3e1a-4ba6-92f0-e5e5f78c0434.de2054b6-fe8c-47dd-995a-59198f8328fc",
       "url": "https://www.xbox.com/en-US/games/abriss-build-to-destroy",
       "releaseDate": "2024-03-07",
-      "rating": 3.6,
+      "rating": 3.4,
       "categories": [
         "Puzzle & trivia"
       ],
@@ -41615,7 +41691,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.37997.13765917943869630.a1381402-645d-4e7e-96a0-6a98802eb7e8.af1878ae-2a4e-4cc2-9441-27904d34dfa2",
       "url": "https://www.xbox.com/en-US/games/freestyle-football-2-ultimate-edition",
       "releaseDate": "2026-12-03",
-      "rating": 3.2,
+      "rating": 3.1,
       "categories": [
         "Sports"
       ],
@@ -43473,7 +43549,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.22785.14403140815475178.f41a01c7-b36d-411d-8307-cc731c1bf25b.6640a098-ce9a-4e0b-b228-3340f946bf03",
       "url": "https://www.xbox.com/en-US/games/creepy-tale-snow-child",
       "releaseDate": "2026-10-15",
-      "rating": 4.8,
+      "rating": 4.7,
       "categories": [
         "Action & adventure",
         "Puzzle & trivia",
@@ -45129,32 +45205,6 @@
       "publisherName": "Dotemu"
     },
     {
-      "name": "Warhounds",
-      "title": "Warhounds",
-      "image": "https://store-images.s-microsoft.com/image/apps.15911.14566058085588265.54baa4ca-3d46-4631-81f0-36dd454e23a6.add126e7-1f00-42f1-a58d-57ac5e31efd0",
-      "url": "https://www.xbox.com/en-US/games/warhounds",
-      "releaseDate": "2026-12-23",
-      "rating": 0.0,
-      "categories": [
-        "Strategy",
-        "Action & adventure",
-        "Role playing"
-      ],
-      "developer": "The First Studios",
-      "publisher": "Brightika, Inc.",
-      "price": 34.99,
-      "currency": "USD",
-      "productId": "9P293LW5SLS6",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XboxSeriesX"
-      ],
-      "description": "Warhounds is a turn-based tactical game about an elite mercenary squad with an old-school action movie vibe, inspired by XCOM and Jagged Alliance. Recruit unique fighters, upgrade your base, and fight for Africa’s future. Less fake RNG, more true ballistics and lethal tactics.",
-      "developerName": "The First Studios",
-      "publisherName": "Brightika, Inc."
-    },
-    {
       "name": "Puppergeist",
       "title": "Puppergeist",
       "image": "https://store-images.s-microsoft.com/image/apps.42554.13842460410800249.53b6aba0-711d-411f-b928-08401f4157d6.2ddf9961-3b9d-42c2-a40d-d0f3b1ae5049",
@@ -45746,7 +45796,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.39728.14565191242978481.818b4d7f-2703-40f9-ac17-e6fae654029d.b38327d2-d876-4abd-90aa-548fcdfcfa15",
       "url": "https://www.xbox.com/en-US/games/no-heroes-here-2",
       "releaseDate": "2025-07-01",
-      "rating": 3.3,
+      "rating": 3.5,
       "categories": [
         "Family & kids",
         "Other"
@@ -53974,7 +54024,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.16784.14365716445909798.386daddc-df64-44d7-8dde-6cc2f192ea68.49bafe3c-5acf-48da-bec3-648c60546d6f",
       "url": "https://www.xbox.com/en-US/games/schildmaid-mx",
       "releaseDate": "2025-11-26",
-      "rating": 4.4,
+      "rating": 4.1,
       "categories": [
         "Shooter",
         "Action & adventure"
@@ -69448,30 +69498,6 @@
       "publisherName": "Kairosoft"
     },
     {
-      "name": "Wilderings: The Lost Spring",
-      "title": "Wilderings: The Lost Spring",
-      "image": "https://store-images.s-microsoft.com/image/apps.36022.14304799531494115.27752b45-746b-4e9b-ab92-d69e9af8baeb.fae516a2-3f22-45ec-adde-1f15f50532f9",
-      "url": "https://www.xbox.com/en-US/games/wilderings-the-lost-spring",
-      "releaseDate": "",
-      "rating": 0.0,
-      "categories": [
-        "Action & adventure"
-      ],
-      "developer": "Herobeat Studios",
-      "publisher": "Kabam Games, Inc.",
-      "price": 0,
-      "currency": "USD",
-      "productId": "9PM4ZR174TLN",
-      "availableOn": [
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Master the wilds. Restore a broken world. In this creature-collecting roguelite, dynamic action meets open-world exploration. Befriend mystical Hântu to heal a corrupted land!",
-      "developerName": "Herobeat Studios",
-      "publisherName": "Kabam Games, Inc."
-    },
-    {
       "name": "Little Noah: Scion of Paradise",
       "title": "Little Noah: Scion of Paradise",
       "image": "https://store-images.s-microsoft.com/image/apps.35487.14192459481300833.6b90aae1-cf76-4d40-a7ba-9657c5adc19b.ece03dba-bd04-4446-bf58-efc891aee510",
@@ -69496,6 +69522,30 @@
       "description": "Explore ancient ruins with the alchemist Noah and her trusty cat companion!\r\nCreate unique teams and combos from 40+ recruitable allies in this casual but compelling game!\r\n",
       "developerName": "Cygames, Inc., Grounding Inc.",
       "publisherName": "Cygames, Inc."
+    },
+    {
+      "name": "Wilderings: The Lost Spring",
+      "title": "Wilderings: The Lost Spring",
+      "image": "https://store-images.s-microsoft.com/image/apps.36022.14304799531494115.27752b45-746b-4e9b-ab92-d69e9af8baeb.fae516a2-3f22-45ec-adde-1f15f50532f9",
+      "url": "https://www.xbox.com/en-US/games/wilderings-the-lost-spring",
+      "releaseDate": "",
+      "rating": 0.0,
+      "categories": [
+        "Action & adventure"
+      ],
+      "developer": "Herobeat Studios",
+      "publisher": "Kabam Games, Inc.",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9PM4ZR174TLN",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Master the wilds. Restore a broken world. In this creature-collecting roguelite, dynamic action meets open-world exploration. Befriend mystical Hântu to heal a corrupted land!",
+      "developerName": "Herobeat Studios",
+      "publisherName": "Kabam Games, Inc."
     },
     {
       "name": "Where Is Billy",
@@ -75681,34 +75731,6 @@
       "publisherName": "Restless Corp"
     },
     {
-      "name": "SpotCat vs The Cheddar Mafia In Asia",
-      "title": "SpotCat vs The Cheddar Mafia In Asia",
-      "image": "https://store-images.s-microsoft.com/image/apps.5960.14204098479957788.628699b6-3d36-4908-a655-29e488172070.97de4944-a172-4fe2-bac3-f7d0b5358c42",
-      "url": "https://www.xbox.com/en-US/games/spotcat-vs-the-cheddar-mafia-in-asia",
-      "releaseDate": "2025-09-19",
-      "rating": 3.4,
-      "categories": [
-        "Puzzle & trivia",
-        "Action & adventure",
-        "Family & kids"
-      ],
-      "developer": "Lucky Raccoon Games & Enchant Games",
-      "publisher": "Lucky Raccoon Games",
-      "price": 4.99,
-      "currency": "USD",
-      "productId": "9PFJFMWPWP6W",
-      "availableOn": [
-        "Handheld",
-        "PC",
-        "XCloud",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "SpotCat vs The Cheddar Mafia is a spot-the-difference game with a twist! Explore hand-drawn scenes, catch all 25 mafia rats, and bring peace to Asia. Hidden objects, surprises, and justice await. The continent is counting on you!",
-      "developerName": "Lucky Raccoon Games & Enchant Games",
-      "publisherName": "Lucky Raccoon Games"
-    },
-    {
       "name": "Direction Quad",
       "title": "Direction Quad",
       "image": "https://store-images.s-microsoft.com/image/apps.32457.13536457461057640.490e6760-83c1-4bff-bf6e-6bf5bb429240.b70fafde-58a2-44cf-849d-3844d3c20c6b",
@@ -75735,6 +75757,34 @@
       "description": "",
       "developerName": "Eastasiasoft Limited, No Checkpoint",
       "publisherName": "Eastasiasoft Limited"
+    },
+    {
+      "name": "SpotCat vs The Cheddar Mafia In Asia",
+      "title": "SpotCat vs The Cheddar Mafia In Asia",
+      "image": "https://store-images.s-microsoft.com/image/apps.5960.14204098479957788.628699b6-3d36-4908-a655-29e488172070.97de4944-a172-4fe2-bac3-f7d0b5358c42",
+      "url": "https://www.xbox.com/en-US/games/spotcat-vs-the-cheddar-mafia-in-asia",
+      "releaseDate": "2025-09-19",
+      "rating": 3.4,
+      "categories": [
+        "Puzzle & trivia",
+        "Action & adventure",
+        "Family & kids"
+      ],
+      "developer": "Lucky Raccoon Games & Enchant Games",
+      "publisher": "Lucky Raccoon Games",
+      "price": 4.99,
+      "currency": "USD",
+      "productId": "9PFJFMWPWP6W",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XCloud",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "SpotCat vs The Cheddar Mafia is a spot-the-difference game with a twist! Explore hand-drawn scenes, catch all 25 mafia rats, and bring peace to Asia. Hidden objects, surprises, and justice await. The continent is counting on you!",
+      "developerName": "Lucky Raccoon Games & Enchant Games",
+      "publisherName": "Lucky Raccoon Games"
     },
     {
       "name": "SiNKR",
@@ -76775,7 +76825,6 @@
       "productId": "9PF5W3VTL7CG",
       "availableOn": [
         "PC",
-        "XboxOne",
         "XboxSeriesX"
       ],
       "description": "Perch your towers, upgrade your traps, and prepare to survive the wildest overtime shift in this action tower defense game!",
@@ -78946,7 +78995,7 @@
     {
       "name": "HITMAN World of Assassination",
       "title": "HITMAN World of Assassination",
-      "image": "https://store-images.s-microsoft.com/image/apps.9829.14144194933273826.be1405f7-d70b-4c72-bd28-84d425019bc1.0f95d87e-0f5e-4a09-9afc-65fe33245fbd",
+      "image": "https://store-images.s-microsoft.com/image/apps.40462.14144194933273826.47bc1d76-887c-4be0-b7d4-f9a4ca29408b.709afa0b-116f-4d4b-9a78-6582168a2187",
       "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination",
       "releaseDate": "2022-01-20",
       "rating": 3.7,
@@ -79050,10 +79099,10 @@
       "publisherName": "JoyBits, Inc "
     },
     {
-      "name": "HITMAN World of Assassination Deluxe Edition",
-      "title": "HITMAN World of Assassination Deluxe Edition",
-      "image": "https://store-images.s-microsoft.com/image/apps.31989.13612483279365711.dfb7a40d-dd29-4c9d-9f94-145eeaaabd6f.18478ff0-1e4b-47ff-87e5-d4e4c12075ee",
-      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-deluxe-edition",
+      "name": "HITMAN World of Assassination Part One",
+      "title": "HITMAN World of Assassination Part One",
+      "image": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e",
+      "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-part-one",
       "releaseDate": "2023-12-05",
       "rating": 3.8,
       "categories": [
@@ -79067,7 +79116,7 @@
       "availableOn": [
         "PC"
       ],
-      "description": "Step into the shoes of Agent 47 in the definitive World of Assassination collection. Featuring over 20 iconic locations, hundreds of challenges, and all premium downloadable content in one definitive package. ",
+      "description": "Step into the shoes of Agent 47 and explore the six iconic locations from HITMAN (2016) in Part One of HITMAN World of Assassination.",
       "developerName": "IO Interactive A/S",
       "publisherName": "IO Interactive A/S"
     },
@@ -79344,7 +79393,7 @@
     {
       "name": "HITMAN World of Assassination Part One",
       "title": "HITMAN World of Assassination Part One",
-      "image": "https://store-images.s-microsoft.com/image/apps.30275.14019164979756853.a230aa9b-abdc-4176-a045-0bf4f44f4d87.0b7e5cc5-41e2-45df-b72a-7c5e3167acc8",
+      "image": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e",
       "url": "https://www.xbox.com/en-US/games/hitman-world-of-assassination-part-one",
       "releaseDate": "2023-12-18",
       "rating": 3.8,
@@ -79435,6 +79484,32 @@
       "publisherName": "SCRAPIEDEE SRL"
     },
     {
+      "name": "Darkness Maze Cube",
+      "title": "Darkness Maze Cube",
+      "image": "https://store-images.s-microsoft.com/image/apps.21282.13806894822989020.ebfdfbc3-6da7-4235-9350-c4ca65574e6a.0e8edcda-5187-4542-9015-79a31068c7b9",
+      "url": "https://www.xbox.com/en-US/games/darkness-maze-cube",
+      "releaseDate": "",
+      "rating": 0.0,
+      "categories": [
+        "Action & adventure",
+        "Puzzle & trivia",
+        "Classics"
+      ],
+      "developer": "YAW Studios",
+      "publisher": "YAW Studios",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9MTKBBBF2Z6M",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "Darkness hides deadly secrets. Master brutal mazes in this 90s-inspired hardcore puzzle game. Use sounds and the environment to predict attacks, manage your lives, and find Save Points before it's too late. Survive the Red Eye and escape!",
+      "developerName": "YAW Studios",
+      "publisherName": "YAW Studios"
+    },
+    {
       "name": "Solateria",
       "title": "Solateria",
       "image": "https://store-images.s-microsoft.com/image/apps.50825.13904574266834994.696143a8-a8d1-4ea0-a5a1-7e6a2e07027e.a901671c-0308-4dc2-9f59-29f2cc802e39",
@@ -79458,32 +79533,6 @@
       "description": "Solateria is a hand-drawn action Metroidvania with parry-focused combat. A small fire warrior journeys to find the Primordial Flame, the world’s last hope against the Shadow Plague. Defeat foes with stylish parries and explore mysterious realms to uncover the world’s secrets.",
       "developerName": "",
       "publisherName": "Studio Doodal"
-    },
-    {
-      "name": "Rise of Gun",
-      "title": "Rise of Gun",
-      "image": "https://store-images.s-microsoft.com/image/apps.33378.13915091528885516.086e58d5-eba3-466d-b0e0-3a1f3a17830a.e6cf4737-df81-49a3-a7df-177f58c0512a",
-      "url": "https://www.xbox.com/en-US/games/rise-of-gun",
-      "releaseDate": "",
-      "rating": 0.0,
-      "categories": [
-        "Simulation",
-        "Action & adventure",
-        "Other"
-      ],
-      "developer": "PimpGameStudio",
-      "publisher": "Ultimate Games S.A.",
-      "price": 0,
-      "currency": "USD",
-      "productId": "9N114SB0VPQM",
-      "availableOn": [
-        "PC",
-        "XboxOne",
-        "XboxSeriesX"
-      ],
-      "description": "Run a Gun Shop in a Zombie Apocalypse",
-      "developerName": "PimpGameStudio",
-      "publisherName": "Ultimate Games S.A."
     },
     {
       "name": "Instant Farmer",
@@ -79514,6 +79563,56 @@
       "publisherName": "Mens Sana Interactive"
     },
     {
+      "name": "Rise of Gun",
+      "title": "Rise of Gun",
+      "image": "https://store-images.s-microsoft.com/image/apps.33378.13915091528885516.086e58d5-eba3-466d-b0e0-3a1f3a17830a.e6cf4737-df81-49a3-a7df-177f58c0512a",
+      "url": "https://www.xbox.com/en-US/games/rise-of-gun",
+      "releaseDate": "",
+      "rating": 0.0,
+      "categories": [
+        "Simulation",
+        "Action & adventure",
+        "Other"
+      ],
+      "developer": "PimpGameStudio",
+      "publisher": "Ultimate Games S.A.",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9N114SB0VPQM",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "Run a Gun Shop in a Zombie Apocalypse",
+      "developerName": "PimpGameStudio",
+      "publisherName": "Ultimate Games S.A."
+    },
+    {
+      "name": "Formula Racing GP: Apex Overtaking",
+      "title": "Formula Racing GP: Apex Overtaking",
+      "image": "https://store-images.s-microsoft.com/image/apps.23273.14336518417371558.382c8ffb-32be-4997-aa84-aeb8bd50103b.c44a6c85-b587-4aa1-9e6c-21052ecc3d6e",
+      "url": "https://www.xbox.com/en-US/games/formula-racing-gp-apex-overtaking",
+      "releaseDate": "",
+      "rating": 0.0,
+      "categories": [
+        "Simulation"
+      ],
+      "developer": "SCRAPIEDEE SRL",
+      "publisher": "SCRAPIEDEE SRL",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9PP41NMC4PM3",
+      "availableOn": [
+        "PC",
+        "XboxOne",
+        "XboxSeriesX"
+      ],
+      "description": "",
+      "developerName": "SCRAPIEDEE SRL",
+      "publisherName": "SCRAPIEDEE SRL"
+    },
+    {
       "name": "Sort Them Ducks",
       "title": "Sort Them Ducks",
       "image": "https://store-images.s-microsoft.com/image/apps.20989.13536519793670724.cc36f8a4-5f83-4ede-b36e-c8d5b6b69a37.9b81defe-ad09-4ac7-8a35-48207b1b6334",
@@ -79538,6 +79637,32 @@
       "description": "Get Your Ducks in a Row, One Shelf at a Time",
       "developerName": "Sandouq Studio, Mr.Duck",
       "publisherName": "Ultimate Games S.A."
+    },
+    {
+      "name": "Mourning Tide",
+      "title": "Mourning Tide",
+      "image": "https://store-images.s-microsoft.com/image/apps.17224.13643755756571954.cc729992-38bc-46d1-9053-12c2f400e54e.11114f05-3cd8-4dc7-a395-40daa1294537",
+      "url": "https://www.xbox.com/en-US/games/mourning-tide",
+      "releaseDate": "",
+      "rating": 0.0,
+      "categories": [
+        "Action & adventure",
+        "Simulation",
+        "Other"
+      ],
+      "developer": "BLACK LANTERN COLLECTIVE",
+      "publisher": "BLACK LANTERN COLLECTIVE",
+      "price": 0,
+      "currency": "USD",
+      "productId": "9NGL55F7D1FW",
+      "availableOn": [
+        "Handheld",
+        "PC",
+        "XboxSeriesX"
+      ],
+      "description": "",
+      "developerName": "BLACK LANTERN COLLECTIVE",
+      "publisherName": "BLACK LANTERN COLLECTIVE"
     }
   ]
 }
